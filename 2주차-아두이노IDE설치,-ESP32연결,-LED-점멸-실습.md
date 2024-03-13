@@ -91,14 +91,16 @@ ESP32 연결
 <img src="https://github.com/park-02/My_home/assets/163229907/d287459f-8755-41d1-978d-fec598b51748.png" img width="400px" height="300px">
 
 -----------------------------------
-**7. .**
+**7. 내 컴퓨터에서 드라이버 찾아보기 .**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/3946d645-9a3a-476a-bd97-60f1fec7750c.png" img width="400px" height="300px">
 
+**8. CP210x 드라이버 다운로드하고 압축 푼 파일을 찾아서 확인을 눌러 줍니다.**
 
+<img src="https://github.com/park-02/My_home/assets/163229907/c651dcd1-0a15-4bd7-9733-1728cffa41f3.png" img width="400px" height="300px">
 
+**9.다음을 눌러 주면 설치가 끝납니다.**
 
-
-
+<img src="https://github.com/park-02/My_home/assets/163229907/5e4c044a-2c26-4084-8164-b40440fa6ece" img width="400px" height="300px">
 
 
