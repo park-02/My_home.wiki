@@ -78,5 +78,7 @@ ESP32 연결
 <img src="https://github.com/park-02/My_home/assets/163229907/a71e6660-6096-4fc7-8e2a-e3132fbdac1b.png" img width="300px" height="500px">
 
 ----------------------------------------
-**5. 파일 -> 기본 설정을 들어갑니다.**
+**5. 아래 사이트에 들어가서 CP210x 드라이버다운로드**
+
+<https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads>
 
