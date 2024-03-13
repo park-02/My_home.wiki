@@ -116,11 +116,11 @@ ESP32 연결
 
 <img src="https://github.com/park-02/My_home/assets/163229907/1146c2ea-4f9a-4d6a-b1a5-1269d0717190" img width="400px" height="300px">
 
--------------------------------------
+--------------------------------
 
-**11.파일 -> 예제 -> 01.Basics -> Blink .**
+LED 점멸 실습
+==========================
 
-![9](https://github.com/park-02/My_home/assets/163229907/d1020e93-7cd5-4d58-96f8-628833a5fa18)
 
 
 
