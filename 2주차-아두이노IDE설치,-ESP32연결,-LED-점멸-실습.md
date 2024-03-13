@@ -95,12 +95,26 @@ ESP32 연결
 
 <img src="https://github.com/park-02/My_home/assets/163229907/3946d645-9a3a-476a-bd97-60f1fec7750c.png" img width="400px" height="300px">
 
+-----------------------------------------------
 **8. CP210x 드라이버 다운로드하고 압축 푼 파일을 찾아서 확인을 눌러 줍니다.**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/c651dcd1-0a15-4bd7-9733-1728cffa41f3.png" img width="400px" height="300px">
 
+---------------------------------------
 **9.다음을 눌러 주면 설치가 끝납니다.**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/5e4c044a-2c26-4084-8164-b40440fa6ece" img width="400px" height="300px">
+
+-----------------------------------------
+
+**10.보드 및 포트 선택에 들어갑니다.**
+
+<img src="https://github.com/park-02/My_home/assets/163229907/90ea5312-c152-4c8c-b90c-8a4642f74d51" img width="400px" height="300px">
+
+---------------------------------------
+**11.검색에 doit 검색후 DOIT ESP32 DEVKIT V1 -> COM3 Serial Port(USB) -> 확인.**
+
+<img src="https://github.com/park-02/My_home/assets/163229907/1146c2ea-4f9a-4d6a-b1a5-1269d0717190" img width="400px" height="300px">
+
 
 
