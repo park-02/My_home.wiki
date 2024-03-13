@@ -63,17 +63,19 @@ ESP32 연결
 -------------------------------
 **2. 에디터 빠른 제안 체크 후 추가 보드 관리자 URL에 "https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json" 입력해 줍니다.**
 
-<img src="https://github.com/park-02/My_home/assets/163229907/aa4d0cca-b439-47d5-8345-9aab833b9f3f.png" img width="400px" height="300px">
+<img src="https://github.com/park-02/My_home/assets/163229907/aa4d0cca-b439-47d5-8345-9aab833b9f3f.png" img width="600px" height="500px">
 
+--------------------------
 
+**3. 사이드 탭에서 보드 매니저 선택.**
 
+<img src="https://github.com/park-02/My_home/assets/163229907/34371c48-b9ea-4cf1-b3d7-b2776fe1b53e.png" img width="400px" height="300px">
 
+-------------------------------
 
+**3. 필더 검색에 "esp32 검색 후 꼭 esp32 #by Espressif# 설치 하기 .**
 
-
-
-
-
+<img src="https://github.com/park-02/My_home/assets/163229907/a71e6660-6096-4fc7-8e2a-e3132fbdac1b.png" img width="300px" height="500px">
 
 
 
