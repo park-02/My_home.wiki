@@ -56,10 +56,14 @@
 ESP32 연결
 ====================================
 
-**1. 파일 - 기본 설정을 들어갑니다.**
+**1. 파일 -> 기본 설정을 들어갑니다.**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/2a1f64be-13c0-4a7e-a0c5-73aa36d01f23.png" img width="300px" height="400px">
 
+-------------------------------
+**2. 에디터 빠른 제안 체크 후 추가 보드 관리자 URL에 "https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json" 입력해 줍니다.**
+
+<img src="https://github.com/park-02/My_home/assets/163229907/aa4d0cca-b439-47d5-8345-9aab833b9f3f.png" img width="400px" height="300px">
 
 
 
