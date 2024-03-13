@@ -2,8 +2,40 @@
 ====================================
 *이두이노IDE 설치방법
 
+이두이노IDE 설치방법
+=============================
+**1. 사이트에 들어가 줍니다.**
+
+<https://www.arduino.cc/en/software>
 
 
-<img src="![1](https://github.com/park-02/My_home/assets/163229907/69036767-5b4b-4bc1-b348-a57886d8bcf1)" width="40%" height="30%" title="px(픽셀) 크기 설정"
+<img src="https://github.com/park-02/My_home/assets/163229907/6d0a4770-a9ba-46b9-8555-1ee8c8177420.png" img width="500px" height="300px">
+
+----------------------------------------
+**2. JUST DOWNLOAD 눌러줍니다.**
+
+<img src="https://github.com/park-02/My_home/assets/163229907/2648d847-6ae8-4ba0-b8d3-e09f4d81b579.png" img width="500px" height="300px">
+
+-----------------------------
+
+
+**3. JUST DOWNLOAD 누르면 자동으로 다운로드 됩니다.**
+
+<img src="https://github.com/park-02/My_home/assets/163229907/7545c3f8-9afc-422f-967b-952954e04c8d.png" img width="500px" height="300px">
+
+---------------------------------
+**4. 다운로드가 완료 되면 동의함을 눌러줍니다.**
+
+<img src="https://github.com/park-02/My_home/assets/163229907/0255d698-da5e-437e-b8d5-dac30f7717ad.png" img width="400px" height="300px">
+
+-------------------------------------
+
+**5. 전용에서 모든 사용자로 변경후 다음 버튼을 눌러줍니다
+
+<img src="https://github.com/park-02/My_home/assets/163229907/7f4eef83-0ec9-4554-9dc3-d84819d11b9c.png" img width="400px" height="300px">
+
+--------------------------------------
+
+
 
 
