@@ -55,3 +55,21 @@
 
 ESP32 연결
 ====================================
+
+**1. 파일 - 기본 설정을 들어갑니다.**
+
+<img src="https://github.com/park-02/My_home/assets/163229907/2a1f64be-13c0-4a7e-a0c5-73aa36d01f23.png" img width="300px" height="400px">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
