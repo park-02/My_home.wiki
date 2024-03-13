@@ -78,7 +78,27 @@ ESP32 연결
 <img src="https://github.com/park-02/My_home/assets/163229907/a71e6660-6096-4fc7-8e2a-e3132fbdac1b.png" img width="300px" height="500px">
 
 ----------------------------------------
-**5. 아래 사이트에 들어가서 CP210x 드라이버다운로드**
+**5. 아래 사이트에 들어가서 CP210x 드라이버 다운로드하고 압축을 풀어 줍니다.**
 
 <https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads>
+
+<img src="https://github.com/park-02/My_home/assets/163229907/34a2d610-6e85-43ef-9669-d0c3f6035477.png" img width="400px" height="300px">
+
+--------------------------------
+
+**6. 장치 관리자에 들어가 기타장치(CP2102 USB to UART Bridge Controller) 우 클릭후 드라이버 업데이트를 눌러 줍니다.**
+
+<img src="https://github.com/park-02/My_home/assets/163229907/d287459f-8755-41d1-978d-fec598b51748.png" img width="400px" height="300px">
+
+-----------------------------------
+**7. .**
+
+<img src="https://github.com/park-02/My_home/assets/163229907/3946d645-9a3a-476a-bd97-60f1fec7750c.png" img width="400px" height="300px">
+
+
+
+
+
+
+
 
