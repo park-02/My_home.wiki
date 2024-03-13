@@ -121,6 +121,23 @@ ESP32 연결
 LED 점멸 실습
 ==========================
 
+*소스코드   
+  *int LED_BLUE = 2; // LED가 연결된 핀 번호는 2입니다.   
+   
+void setup() {   
+     
+  pinMode(LED_BLUE, OUTPUT);   
+}   
+
+
+void loop() { // 반복 실행 합니다.   
+  digitalWrite(LED_BLUE, HIGH);  // LED를 켭니다.   
+  delay(1000);    // 1초 동안 대기합니다.                  
+  digitalWrite(LED_BLUE, LOW);   // LED를 끕니다.   
+  delay(1000);    // 1초 동안 대기합니다.                     
+}   
+   
+
 
 
 
