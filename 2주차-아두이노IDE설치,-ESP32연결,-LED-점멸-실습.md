@@ -73,9 +73,10 @@ ESP32 연결
 
 -------------------------------
 
-**3. 필더 검색에 "esp32 검색 후 꼭 esp32 # by Espressif # 설치 하기 .**
+**4. 필더 검색에 "esp32 검색 후 꼭 "esp32 by Espressif" 설치 하기.**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/a71e6660-6096-4fc7-8e2a-e3132fbdac1b.png" img width="300px" height="500px">
 
-
+----------------------------------------
+**5. 파일 -> 기본 설정을 들어갑니다.**
 
