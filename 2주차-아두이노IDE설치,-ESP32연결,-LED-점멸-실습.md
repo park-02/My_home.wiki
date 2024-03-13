@@ -48,4 +48,6 @@
 
 -----------------------------------
 
+**7. 설치가 끝나고 마침을 누르면 이두이노IDE가 자동으로 실행이 됩니다.**
 
+<img src="https://github.com/park-02/My_home/assets/163229907/63c73f9a-f140-4df0-8fc4-67beda3418a6.png" img width="400px" height="300px">
