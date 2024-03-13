@@ -30,12 +30,22 @@
 
 -------------------------------------
 
-**5. 전용에서 모든 사용자로 변경후 다음 버튼을 눌러줍니다
+**5. 전용에서 모든 사용자로 변경 후 다음 버튼을 눌러줍니다**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/7f4eef83-0ec9-4554-9dc3-d84819d11b9c.png" img width="400px" height="300px">
 
 --------------------------------------
 
+**5. 동의함을 눌러줍니다.**
 
+<img src="https://github.com/park-02/My_home/assets/163229907/29f844a7-bd58-4078-a24e-9c1d5c5de294.png" img width="400px" height="300px">
+
+----------------------------------------
+
+**6. 설치를 눌러줍니다**
+
+<img src="https://github.com/park-02/My_home/assets/163229907/6ae641d4-4b28-4e22-b5dd-4b7bfe448a3c.png" img width="400px" height="300px">
+
+-----------------------------------
 
 
