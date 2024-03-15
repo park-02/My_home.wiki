@@ -6,7 +6,7 @@
   * 코드
 * 후기
 
-이두이노IDE 설치방법
+Arduino IDE 설치방법
 =============================
 **1. 사이트에 들어가 줍니다.**
 
@@ -28,7 +28,7 @@
 <img src="https://github.com/park-02/My_home/assets/163229907/7545c3f8-9afc-422f-967b-952954e04c8d.png" img width="500px" height="300px">
 
 ---------------------------------
-**4. 다운로드가 완료 되면 동의함을 눌러줍니다.**
+**4. 다운로드가 완료되면 동의함을 눌러줍니다.**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/0255d698-da5e-437e-b8d5-dac30f7717ad.png" img width="400px" height="300px">
 
