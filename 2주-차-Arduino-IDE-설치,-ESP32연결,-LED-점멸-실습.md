@@ -127,9 +127,6 @@ LED 점멸 실습
 
 ### 소스코드
  
-
-
- 
 int LED_BLUE = 2; // LED가 연결된 핀 번호는 2입니다.   
    
 void setup() {   
