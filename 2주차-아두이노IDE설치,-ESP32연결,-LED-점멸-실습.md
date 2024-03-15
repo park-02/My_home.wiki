@@ -1,6 +1,6 @@
 목차
 ====================================
-* 이두이노IDE 설치방법
+* Arduino IDE 설치방법
 * ESP32연결 방법
 * LED 점멸 실습
   * 코드
@@ -52,7 +52,7 @@
 
 -----------------------------------
 
-**7. 설치가 끝나고 마침을 누르면 이두이노IDE가 자동으로 실행이 됩니다.**
+**7. 설치가 끝나고 마침을 누르면 Arduino IDE가 자동으로 실행이 됩니다.**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/63c73f9a-f140-4df0-8fc4-67beda3418a6.png" img width="400px" height="300px">
 
@@ -77,7 +77,7 @@ ESP32 연결
 
 -------------------------------
 
-**4. 필더 검색에 "esp32 검색 후 꼭 "esp32 by Espressif" 설치 하기.**
+**4. 필더 검색에 "esp32 검색 후 꼭 "esp32 by Espressif" 설치하기.**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/a71e6660-6096-4fc7-8e2a-e3132fbdac1b.png" img width="300px" height="500px">
 
@@ -90,7 +90,7 @@ ESP32 연결
 
 --------------------------------
 
-**6. 장치 관리자에 들어가 기타장치(CP2102 USB to UART Bridge Controller) 우 클릭후 드라이버 업데이트를 눌러 줍니다.**
+**6. 장치 관리자에 들어가 기타 장치 (CP2102 USB to UART Bridge Controller) 우클릭 후 드라이버 업데이트를 눌러 줍니다.**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/d287459f-8755-41d1-978d-fec598b51748.png" img width="400px" height="300px">
 
@@ -105,18 +105,18 @@ ESP32 연결
 <img src="https://github.com/park-02/My_home/assets/163229907/c651dcd1-0a15-4bd7-9733-1728cffa41f3.png" img width="400px" height="300px">
 
 ---------------------------------------
-**9.다음을 눌러 주면 설치가 끝납니다.**
+**9. 다음을 눌러 주면 설치가 끝납니다.**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/5e4c044a-2c26-4084-8164-b40440fa6ece" img width="400px" height="300px">
 
 -----------------------------------------
 
-**10.보드 및 포트 선택에 들어갑니다.**
+**10. 보드 및 포트 선택에 들어갑니다.**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/90ea5312-c152-4c8c-b90c-8a4642f74d51" img width="400px" height="300px">
 
 ---------------------------------------
-**11.검색에 doit 검색후 DOIT ESP32 DEVKIT V1 -> COM3 Serial Port(USB) -> 확인.**
+**11. 검색에 doit 검색 후 DOIT ESP32 DEVKIT V1 -> COM3 Serial Port(USB) -> 확인.**
 
 <img src="https://github.com/park-02/My_home/assets/163229907/1146c2ea-4f9a-4d6a-b1a5-1269d0717190" img width="400px" height="300px">
 
@@ -138,12 +138,18 @@ void setup() {
 }   
 
 
-void loop() { // 반복 실행 합니다.   
+void loop() { // 반복 실행합니다.   
   digitalWrite(LED_BLUE, HIGH);  // LED를 켭니다.   
   delay(1000);    // 1초 동안 대기합니다.                  
   digitalWrite(LED_BLUE, LOW);   // LED를 끕니다.   
   delay(1000);    // 1초 동안 대기합니다.                     
 }   
+
+*실행
+  *ESP32 보드를 컴퓨터에 연결합니다.
+  *Arduino IDE에 코드를 컴파일하고 업로드합니다.
+  *LED가 1초 간격으로 켜지고 꺼지는 것을 반복합니다.
+
    
 
 
