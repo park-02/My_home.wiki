@@ -133,8 +133,7 @@ ESP32 연결
 
 ### 소스코드
 
-<pre><code>
-int LED_BLUE = 2; // LED가 연결된 핀 번호는 2입니다.   
+<pre><code> int LED_BLUE = 2; // LED가 연결된 핀 번호는 2입니다.   
    
 void setup() {   
      
