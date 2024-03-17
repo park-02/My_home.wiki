@@ -133,7 +133,7 @@ ESP32 연결
 
 ### 소스코드
 
-<pre><code> int LED_BLUE = 2; // LED가 연결된 핀 번호는 2입니다.   
+<pre><code>int LED_BLUE = 2; // LED가 연결된 핀 번호는 2입니다.   
    
 void setup() {   
      
@@ -146,8 +146,8 @@ void loop() { // 반복 실행합니다.
   delay(1000);    // 1초 동안 대기합니다.                  
   digitalWrite(LED_BLUE, LOW);   // LED를 끕니다.   
   delay(1000);    // 1초 동안 대기합니다.                     
-}   
-</pre></code>
+}</pre></code>
+
 ### 실행
   * ESP32 보드를 컴퓨터에 연결합니다.
   * Arduino IDE에 코드를 컴파일하고 업로드합니다.
