@@ -161,6 +161,42 @@ https://github.com/park-02/My_home/assets/163229907/d5b75809-374b-4e0a-bc83-50d4
 ----------------------------------
 번외
 ===================================
+간단하게 1초가 아닌 3초와 0.5초도 해봤습니다.
+<pre><code>int LED_BLUE = 2; // LED가 연결된 핀 번호는 2입니다.   
+   
+void setup() {   
+     
+  pinMode(LED_BLUE, OUTPUT);   
+}   
+
+
+void loop() { // 반복 실행합니다.   
+  digitalWrite(LED_BLUE, HIGH);  // LED를 켭니다.   
+  delay(3000);    // 3초 동안 대기합니다.                  
+  digitalWrite(LED_BLUE, LOW);   // LED를 끕니다.   
+  delay(3000);    // 3초 동안 대기합니다.                     
+}</pre></code>
+
+https://github.com/park-02/My_home/assets/163229907/72fdfd71-add0-4bdc-810b-4ff309dd03f3
+
+<pre><code>int LED_BLUE = 2; // LED가 연결된 핀 번호는 2입니다.   
+   
+void setup() {   
+     
+  pinMode(LED_BLUE, OUTPUT);   
+}   
+
+
+void loop() { // 반복 실행합니다.   
+  digitalWrite(LED_BLUE, HIGH);  // LED를 켭니다.   
+  delay(500);    // 3초 동안 대기합니다.                  
+  digitalWrite(LED_BLUE, LOW);   // LED를 끕니다.   
+  delay(500);    // 3초 동안 대기합니다.                     
+}</pre></code>
+
+Uploading KakaoTalk_20240318_191709121.mp4…
+
+
 
 
 후기
