@@ -162,6 +162,9 @@ https://github.com/park-02/My_home/assets/163229907/d5b75809-374b-4e0a-bc83-50d4
 번외
 ===================================
 간단하게 1초가 아닌 3초와 0.5초도 해봤습니다.
+
+소스코드
+
 <pre><code>int LED_BLUE = 2; // LED가 연결된 핀 번호는 2입니다.   
    
 void setup() {   
@@ -178,6 +181,11 @@ void loop() { // 반복 실행합니다.
 }</pre></code>
 
 https://github.com/park-02/My_home/assets/163229907/72fdfd71-add0-4bdc-810b-4ff309dd03f3
+
+결과
+  * LED가 3초 간격으로 켜지고 꺼지는 것을 확인합니다.
+
+소스코드
 
 <pre><code>int LED_BLUE = 2; // LED가 연결된 핀 번호는 2입니다.   
    
@@ -198,7 +206,8 @@ void loop() { // 반복 실행합니다.
 
 https://github.com/park-02/My_home/assets/163229907/b68b603b-7c9d-49e9-be6c-2247f89817de
 
-
+결과
+  * LED가 0.5초 간격으로 켜지고 꺼지는 것을 확인합니다.
 
 
 
