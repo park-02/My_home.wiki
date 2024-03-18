@@ -189,9 +189,9 @@ void setup() {
 
 void loop() { // 반복 실행합니다.   
   digitalWrite(LED_BLUE, HIGH);  // LED를 켭니다.   
-  delay(500);    // 3초 동안 대기합니다.                  
+  delay(500);    // 0.5초 동안 대기합니다.                  
   digitalWrite(LED_BLUE, LOW);   // LED를 끕니다.   
-  delay(500);    // 3초 동안 대기합니다.                     
+  delay(500);    // 0.5초 동안 대기합니다.                     
 }</pre></code>
 
 
