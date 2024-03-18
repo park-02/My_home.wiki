@@ -194,7 +194,10 @@ void loop() { // 반복 실행합니다.
   delay(500);    // 3초 동안 대기합니다.                     
 }</pre></code>
 
-Uploading KakaoTalk_20240318_191709121.mp4…
+
+
+https://github.com/park-02/My_home/assets/163229907/b68b603b-7c9d-49e9-be6c-2247f89817de
+
 
 
 
