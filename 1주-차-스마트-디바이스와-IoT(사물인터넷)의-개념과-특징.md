@@ -21,7 +21,7 @@
   * **자동화 및 제어** : 여러 정보들을 기반으로 스마트 디바이스는 자동으로 일을 처리하거나 사용자가 지시한 명령을 제어할 수 있다.
 
 ![asfasf](https://github.com/park-02/My_home/assets/163229907/e26e9280-fd29-45df-bf80-5bf055f93d9d)
-
+출처 : https://surpriser.tistory.com/1636
 
 
 IoT(사물인터넷)
