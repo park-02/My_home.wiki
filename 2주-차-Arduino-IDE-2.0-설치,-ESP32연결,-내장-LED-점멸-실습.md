@@ -184,7 +184,7 @@ https://github.com/park-02/My_home/assets/163229907/72fdfd71-add0-4bdc-810b-4ff3
 
 결과
   * LED가 3초 간격으로 켜지고 꺼지는 것을 확인합니다.
-
+------------------------------------------
 소스코드
 
 <pre><code>int LED_BLUE = 2; // LED가 연결된 핀 번호는 2입니다.   
