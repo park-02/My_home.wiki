@@ -70,7 +70,7 @@ DAC는 Digital-to-Analog Converter의 약자입니다. 디지털 신호를 아�
 
 ### 실습[2] 내용
 
-* 이 실습에서는 ESP32 Devkit의 LED를 사용하여 PWM(Pulse Width Modulation)을 통해 LED의 밝기를 조절하는 간단한 예제입니다. LED가 점차 켜지고 점차 꺼지는 효과를 만드는 프로그램을 작성합니다.
+* 이 실습에서는 ESP32 Devkit의 LED를 사용하여 PWM(Pulse Width Modulation)을 통해 LED의 밝기를 조절하는 예제입니다. LED가 점차 켜지고 점차 꺼지는 효과를 만드는 프로그램을 작성합니다.
 
 ### 준비물
 * ESP32 Devkit, Led 모듈, 점퍼케이블   
