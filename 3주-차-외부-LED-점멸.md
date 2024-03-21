@@ -15,10 +15,10 @@ ESP32 Devkit은 EN,VIN,3V3,GND, 그리고 입력 전용 핀(34, 35, 36, 39)을 �
 ------------------------
 ### 실습[1] 내용
 
-* 이 실습에서는 ESP32 Devkit를 사용하여 LED를 1초 동안 켜고 1초 동안 끄는 것을 반복하는 프로그램을 작성합니다.
+* 이 실습에서는 ESP32를 사용하여 LED를 1초 동안 켜고 1초 동안 끄는 것을 반복하는 프로그램을 작성합니다.
 
 ### 준비물
-* ESP32 Devkit, Led 모듈, 점퍼케이블   
+* ESP32, ESP32 확장실드, Led 모듈, 점퍼케이블   
 
 <img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
 <img src="https://github.com/park-02/My_home/assets/163229907/8924477c-dcab-4c71-b2a5-3825f9ae0a97" img width="200px" height="100px">
@@ -76,7 +76,7 @@ PWM과 DAC의 차이점은 PWM은 디지털 출력을 사용하여 아날로그 
 * 이 실습에서는 ESP32 Devkit의 LED를 사용하여 PWM(Pulse Width Modulation)을 통해 LED의 밝기를 조절하는 예제입니다. LED가 점차 켜지고 점차 꺼지는 효과를 만드는 프로그램을 작성합니다.
 
 ### 준비물
-* ESP32 Devkit, Led 모듈, 점퍼케이블   
+* ESP32, ESP32 확장실드, Led 모듈, 점퍼케이블   
 
 <img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
 <img src="https://github.com/park-02/My_home/assets/163229907/8924477c-dcab-4c71-b2a5-3825f9ae0a97" img width="200px" height="100px">
@@ -121,10 +121,10 @@ https://github.com/park-02/My_home/assets/163229907/a0a6c5f2-6d92-43bd-9bba-0712
 
 ### 실습[3] 내용
 
-* 이 실습에서는 ESP32 Devkit의 버튼을 사용하여 LED를 제어하는 예제입니다. 버튼의 상태에 따라 LED가 켜지거나 꺼집니다.
+* 이 실습에서는 ESP32의 버튼을 사용하여 LED를 제어하는 예제입니다. 버튼의 상태에 따라 LED가 켜지거나 꺼집니다.
 
 ### 준비물
-* ESP32 Devkit, Led 모듈, 점퍼케이블, 버튼모듈듈         
+* ESP32, ESP32 확장실드, Led 모듈, 점퍼케이블, 버튼모듈듈         
 
 <img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
 <img src="https://github.com/park-02/My_home/assets/163229907/8924477c-dcab-4c71-b2a5-3825f9ae0a97" img width="200px" height="100px">
@@ -173,7 +173,7 @@ https://github.com/park-02/My_home/assets/163229907/e115d3ec-619b-415d-be37-fc96
 
 ### 실습[4] 내용
 
-* 이 실습에서는 ESP32 Devkit의 가변 저항을 사용하여 LED의 밝기를 제어하는 예제입니다. 가변 저항의 값을 읽어와 LED의 밝기를 조절합니다.
+* 이 실습에서는 ESP32의 가변 저항을 사용하여 LED의 밝기를 제어하는 예제입니다. 가변 저항의 값을 읽어와 LED의 밝기를 조절합니다.
 
 ### 가변 저항
 
@@ -191,7 +191,7 @@ Wi-Fi사용 중인 경우에는 ADC2 채널은 사용할 수 없습니다.
 
 
 ### 준비물
-* ESP32 Devkit, Led 모듈, 점퍼케이블, 가변저항모듈       
+* ESP32, ESP32 확장실드, Led 모듈, 점퍼케이블, 가변저항모듈       
 
 <img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
 <img src="https://github.com/park-02/My_home/assets/163229907/8924477c-dcab-4c71-b2a5-3825f9ae0a97" img width="200px" height="100px">
@@ -235,8 +235,6 @@ https://github.com/park-02/My_home/assets/163229907/0801fdde-c746-4227-b817-0896
 
 후기
 =======================
-ESP32 Devkit을 사용하여 다양한 센서와 외부 장치를 제어하는 방법에 대해 배울 수 있었습니다. 각 예제를 통해 전자 공학의 기본 개념과 프로그래밍 기술을 활용하여 다양한 기능을 구현하는 데 도움이 되었습니다. 앞으로도 이러한 학습을 바탕으로 창의적이고 다양한 프로젝트를 구상하고 실현해 나갈 수 있을 것입니다.
-
 이번 실습을 통해 ESP32를 사용하여 LED의 밝기를 조절하거나 버튼을 사용하여 버튼 상태에 따라 LED가 켜지고 꺼지고 가변저항기를 이용하여 저항값을 실시간으로 변경하는 등 다양한 값을 설정하면서 다양한 센서와 외부 장치를 제어하는 방법과 제어에 필요한 프로그래밍을 배웠습니다. 이를 통해 전자공학의 기본개념과 프로그래밍 기술을 활용하여 다양한 기능을 구현하는 경험을 했습니다. 예제를 따라하면서 전자공학에 대한 이해도가 높아지고, 실제로 코드를 작성하고 실행시키며 외부 장치의 동작을 관찰하면서 전자공학에 대한 흥미가 더욱 높아졌습니다. 앞으로도 이러한 학습을 통해 다양한 외부 장치를 만나고 싶습니다.
 
 
