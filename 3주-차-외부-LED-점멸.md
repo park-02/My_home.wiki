@@ -65,6 +65,7 @@ https://github.com/park-02/My_home/assets/163229907/e42de518-7e7c-473e-8d4f-32f3
 ================================
 ESP32 Devkit은 EN, VIN, 3V3, GND 핀 및 입력 전용 핀(34, 35, 36, 39)을 제외한 모든 핀을 아날로그 출력으로 사용할 수 있습니다. 이는 디지털 출력 핀과 동일합니다. 또한, ESP32는 아두이노와 동일하게 PWM(Pulse Width Modulation) 출력을 지원하며, DAC(Digital-to-Analog Converter)를 추가로 지원합니다.
 
+<img src="https://github.com/park-02/My_home/assets/163229907/84981809-e03e-42ae-a47d-ff1419f5172f" img width="700px" height="500px">
 
 ### PWM
 
