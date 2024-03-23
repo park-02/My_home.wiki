@@ -17,6 +17,8 @@ ESP32 Devkit은 EN,VIN,3V3,GND, 그리고 입력 전용 핀(34, 35, 36, 39)을 �
 
 <img src="https://github.com/park-02/My_home/assets/163229907/c2f062f6-8f89-4937-9886-0ae25848a36e" img width="700px" height="500px">
 
+GPIO : GPIO는 General Purpose Input/Output의 약자로, 디지털 또는 아날로그 입력 및 출력을 처리하는 다목적 핀이다.
+
 ------------------------
 ### 실습[1] 내용
 
