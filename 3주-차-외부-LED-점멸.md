@@ -80,6 +80,8 @@ ESP32 Devkit은 EN, VIN, 3V3, GND 핀 및 입력 전용 핀(34, 35, 36, 39)을 �
 ### PWM
 
 PWM(Pulse Width Modulation)은 pulse(파형), width(폭), modulation(변조)의 약자로 펄스 폭 변조를 말하는 것 입니다. 주어진 시간 동안 신호를 고정된 주기로 HIGH(1) 상태와 LOW(0) 상태로 교대하여 아날로그적인 출력을 만드는 기술입니다. 쉽게 말해, 디지털 신호를 아날로그 신호처럼 흉내내는 것 입니다.
+
+
 ![ㅁㄴㄹㄴㄹ](https://github.com/park-02/My_home/assets/163229907/1929e93a-6e0e-4c62-bbeb-f5d69eedbfb9)
 
 디지털 신호는 HIGH(1) 상태와 LOW(0)상태 밖에 없기 때문에 중간의 값이 존재할수 없다 하지만 아날로그 신호는 다양한 값을 가질수 있다.
