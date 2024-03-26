@@ -87,7 +87,6 @@ PWM(Pulse Width Modulation)은 pulse(파형), width(폭), modulation(변조)의 
 디지털 신호는 HIGH(1) 상태와 LOW(0)상태 밖에 없기 때문에 중간의 값이 존재할수 없다 하지만 아날로그 신호는 다양한 값을 가질수 있다.
 그렇기 때문에 디지털 신호를 LED에 연결하면 LED가 On/Off 동작만 하게 되고, 아날로그 신호에 LED를 연결하게 되면 LED가 On/Off도 되지만 LED의 불빛 밝기도 조절이된다.
 
-출처: https://dokkodai.tistory.com/188 [OSHW Alchemist:티스토리]
 이를 통해 전압이나 전력을 비례적으로 조절할 수 있어, LED의 밝기 조절이나 모터의 속도 조절 등 다양한 응용에 활용됩니다. PWM은 주기와 듀티 사이클을 조절하여 출력을 제어하며, 이를 통해 다양한 전자 장치를 효과적으로 제어할 수 있습니다.
 
 
