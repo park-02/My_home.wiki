@@ -88,6 +88,8 @@ PWM(Pulse Width Modulation)은 pulse(파형), width(폭), modulation(변조)의 
 그렇기 때문에 디지털 신호를 LED에 연결하면 LED가 On/Off 동작만 하게 되고, 아날로그 신호에 LED를 연결하게 되면 LED가 On/Off도 되지만 LED의 불빛 밝기도 조절이된다.
 
 
+![ㅎㅁㅎㅁㅎㅁㅎ](https://github.com/park-02/My_home/assets/163229907/0098b6cb-2bba-41f4-9664-7ddd29a35e61)
+
 
 
 ### DAC 
