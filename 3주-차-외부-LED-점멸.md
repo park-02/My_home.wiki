@@ -85,9 +85,10 @@ PWM(Pulse Width Modulation)은 pulse(파형), width(폭), modulation(변조)의 
 
 Duty Cycle(듀티 사이클)은 주기 동안 신호가 HIGH(1) 상태로 유지되는 비율을 나타냅니다. 보통 백분율로 표시되며, 0%에서 100%까지의 값을 가질 수 있습니다. Duty Cycle이 50%라면, 신호는 주기의 절반 동안 HIGH 상태로 유지됩니다. Duty Cycle을 조절함으로써 PWM 신호의 폭을 제어하여 아날로그적인 출력을 조절할 수 있습니다.
  
+![ㅋㅌㅊㅋㅍ](https://github.com/park-02/My_home/assets/163229907/96965019-5514-4e5b-87a3-81f3cbf4ad5b)
 
         
-![ㅎㅁㅇㅎㄴ](https://github.com/park-02/My_home/assets/163229907/b0c3d157-595c-4457-902c-8bedef1ef756)
+
 
 디지털 신호는 HIGH(1) 상태와 LOW(0) 상태 밖에 없기 때문에 중간의 값이 존재할 수 없습니다. 하지만 아날로그 신호는 다양한 값을 가질 수 있습니다. 그렇기 때문에 디지털 신호를 LED에 연결하면 LED가 On/Off 동작만 하게 되고, 아날로그 신호에 LED를 연결하게 되면 LED가 On/Off도 되지만 LED의 빛의 밝기도 조절할 수 있습니다.
 ![ㅁㄴㄹㄴㄹ](https://github.com/park-02/My_home/assets/163229907/1929e93a-6e0e-4c62-bbeb-f5d69eedbfb9)   
