@@ -81,7 +81,13 @@ ESP32 Devkit은 EN, VIN, 3V3, GND 핀 및 입력 전용 핀(34, 35, 36, 39)을 �
 
 PWM(Pulse Width Modulation)은 pulse(파형), width(폭), modulation(변조)의 약자로 펄스 폭 변조를 말하는 것입니다. 이 기술은 주어진 시간 동안 신호의 HIGH(1) 상태와 LOW(0) 상태를 교대하여 아날로그적인 출력을 만들어냅니다. 이를 통해 신호에서 특정 시간 동안의 HIGH(1) 비율을 조절함으로써 아날로그적인 효과를 만들어내는 것입니다. 이 비율을 Duty Cycle이라고 하며, 이를 조절하여 LED의 밝기를 조절하거나 모터의 속도를 제어할 수 있습니다. PWM은 전력을 효율적으로 관리하고 장치를 효과적으로 제어하는 데 사용됩니다. 또한, PWM을 이용하여 LED가 깜빡거리는 것을 인지할 수 없는 주기로 켜고 끄면 LED의 밝기를 조절할 수 있습니다.  
        
-![ㅎㅁㅎㅁㅎㅁㅎ](https://github.com/park-02/My_home/assets/163229907/0098b6cb-2bba-41f4-9664-7ddd29a35e61)          
+![ㅎㅁㅎㅁㅎㅁㅎ](https://github.com/park-02/My_home/assets/163229907/0098b6cb-2bba-41f4-9664-7ddd29a35e61)  
+
+Duty Cycle(듀티 사이클)은 주기 동안 신호가 HIGH(1) 상태로 유지되는 비율을 나타냅니다. 보통 백분율로 표시되며, 0%에서 100%까지의 값을 가질 수 있습니다. Duty Cycle이 50%라면, 신호는 주기의 절반 동안 HIGH 상태로 유지됩니다. Duty Cycle을 조절함으로써 PWM 신호의 폭을 제어하여 아날로그적인 출력을 조절할 수 있습니다.
+ 
+
+        
+![ㅎㅁㅇㅎㄴ](https://github.com/park-02/My_home/assets/163229907/b0c3d157-595c-4457-902c-8bedef1ef756)
 
 디지털 신호는 HIGH(1) 상태와 LOW(0) 상태 밖에 없기 때문에 중간의 값이 존재할 수 없습니다. 하지만 아날로그 신호는 다양한 값을 가질 수 있습니다. 그렇기 때문에 디지털 신호를 LED에 연결하면 LED가 On/Off 동작만 하게 되고, 아날로그 신호에 LED를 연결하게 되면 LED가 On/Off도 되지만 LED의 빛의 밝기도 조절할 수 있습니다.
 ![ㅁㄴㄹㄴㄹ](https://github.com/park-02/My_home/assets/163229907/1929e93a-6e0e-4c62-bbeb-f5d69eedbfb9)   
