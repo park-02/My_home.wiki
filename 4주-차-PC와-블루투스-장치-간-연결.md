@@ -72,7 +72,7 @@ void loop() {
 <img src="https://github.com/park-02/My_home/assets/163229907/2952c1f2-c2b0-44d4-9c7c-26ebe22e9fca" img width="200px" height="550px">
 <img src="https://github.com/park-02/My_home/assets/163229907/19d37a30-bd55-44da-af8c-e36faae593aa" img width="200px" height="550px">
 
-앱에서 데이터를 보내거나 받으면 ESP32에서도 해당 데이터를 읽거나 보낼 수 있습니다.
+
 
 
 
@@ -80,7 +80,12 @@ void loop() {
 ### 실행
 * ESP32 보드를 컴퓨터에 연결합니다.
 * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
-* 
+* 앱에서 데이터를 보내거나 받으면 ESP32에서도 해당 데이터를 읽거나 보낼 수 있습니다.
+
+
+https://github.com/park-02/My_home/assets/163229907/6df94d0d-ca04-4276-8bb4-dc1596bb11e6
+
+
 
 ### 결과
 * 이 프로그램을 실행한 결과 LED가 1초 간격으로 켜지고 꺼지는 것을 확인할 수 있었습니다. 
