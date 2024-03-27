@@ -280,16 +280,15 @@ void loop() {
 
 </pre>
 
-### 아래는 “nRF Connect for Mobile” 앱을 사용하여 ESP32 연결하는 단계입니다.
+### 아래는 "nRF Connect for Mobile" 앱을 사용하여 ESP32와의 연결하는 단계입니다.
 
 1. 먼저 Google Play Store 에서 “nRF Connect for Mobile” 앱을 다운로드하고 설치합니다. (*애플은 안됨*)
 
 <img src="https://github.com/park-02/My_home/assets/163229907/59a4878c-31ec-43a4-8e95-4f2c46ba85eb" img width="300px" height="500px">
 
-
 ---------------------------------
 
-2. 앱을 실행한 후     
+2. 앱을 실행하고, 홈 화면에서 "Scan" 버튼을 탭하여 주변의 BLE(Bluetooth Low Energy) 장치를 검색합니다.   
 
 <img src="https://github.com/park-02/My_home/assets/163229907/e7e1d7de-c932-4ed9-8a81-14f7946d6af3" img width="250px" height="550px">
 <img src="https://github.com/park-02/My_home/assets/163229907/fb1c6f9e-0410-49be-a1ac-b92f5801c815" img width="250px" height="550px">
@@ -299,9 +298,8 @@ void loop() {
 
 --------------------------------------
 
-3. 찾은 ESP32를 탭하여 아래와 같이 연결을 시도합니다.
+3. 찾은 RGB LED 서비스 또는 특성을 사용하여 RGB LED의 색상을 변경하거나 제어할 수 있습니다. 이를 통해 ESP32와의 통신이 올바르게 설정되었는지 확인할 수 있습니다.
 
-이러한 단계를 따르면 "Serial Bluetooth terminal" 앱을 사용하여 ESP32와 블루투스로 연결할 수 있습니다.
 <img src="https://github.com/park-02/My_home/assets/163229907/5ab3eb7e-8255-4292-843d-4fd3d5ed4ee3" img width="250px" height="550px">
 <img src="https://github.com/park-02/My_home/assets/163229907/a08f0306-b730-448f-a568-e1fa0a871f29" img width="250px" height="550px">
 <img src="https://github.com/park-02/My_home/assets/163229907/f25c9319-6d87-4e75-955c-2f52dabfda54" img width="250px" height="550px">
