@@ -289,7 +289,14 @@ void loop() {
 
 ---------------------------------
 
-2. 앱을 실행한 후, Bluetooth를 활성화합니다.      
+2. 앱을 실행한 후      
+<img src="https://github.com/park-02/My_home/assets/163229907/e7e1d7de-c932-4ed9-8a81-14f7946d6af3" img width="300px" height="600px">
+<img src="https://github.com/park-02/My_home/assets/163229907/fb1c6f9e-0410-49be-a1ac-b92f5801c815" img width="300px" height="600px">
+<img src="https://github.com/park-02/My_home/assets/163229907/7c565d4d-63b4-43c9-aee7-f10d274d749b" img width="300px" height="600px">
+
+
+
+
 
 <img src="https://github.com/park-02/My_home/assets/163229907/24f1721e-1553-4bec-85f2-5cc7fe227dc6" img width="300px" height="600px">
 <img src="https://github.com/park-02/My_home/assets/163229907/857671cc-b1ac-4809-a4bd-d2477e65648a" img width="300px" height="600px">
