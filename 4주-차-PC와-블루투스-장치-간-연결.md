@@ -4,3 +4,61 @@
  * 실습[1]
  * 실습[2]
  * 실습[3]
+----------------------
+실습[1]
+=======================
+### 실습[1] 내용
+
+* 이 실습에서는 ESP32를 활용하여 블루투스의 클래식 방식을 이용하여 스마트폰과의 통신을 설정하고 데이터를 주고받는 과정을 진행했습니다.
+
+### 소스코드
+<pre>
+#include "BluetoothSerial.h"
+
+const char *pin = "1234"; // PIN 번호를 저장
+
+String device_name = "ParkESP32-BT-Slave"; // 장치 이름 지정
+
+#if !defined(CONFIG_BT_ENABLED) || !defined(CONFIG_BLUEDROID_ENABLED)
+#error Bluetooth is not enabled! Please run `make menuconfig` to and enable it
+#endif
+
+#if !defined(CONFIG_BT_SPP_ENABLED)
+#error Serial Bluetooth not available or not enabled. It is only available for the ESP32 chip.
+#endif
+
+BluetoothSerial SerialBT;
+
+void setup() {
+  Serial.begin(115200); // 을 호출하여 시리얼 통신을 설정합니다.
+  SerialBT.begin(device_name); 
+  Serial.printf("The device with name \"%s\" is started.\nNow you can pair it with Bluetooth!\n", device_name.c_str());
+ 
+  #ifdef USE_PIN
+    SerialBT.setPin(pin);
+    Serial.println("Using PIN");
+  #endif
+}
+
+void loop() {
+  if (Serial.available()) {
+    SerialBT.write(Serial.read()); // 시리얼 포트에서 데이터를 읽어와 Bluetooth로 전송합니다. 
+  }
+  if (SerialBT.available()) {
+    Serial.write(SerialBT.read()); // Bluetooth 버퍼에서 데이터를 읽어와 시리얼 포트로 전송합니다.
+  }
+  delay(20);
+}
+</pre>
+
+### 실행
+* ESP32 보드를 컴퓨터에 연결합니다.
+* Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
+* 프로그램이 업로드되면 LED가 1초 동안 켜지고 1초 동안 꺼지는 것을 반복하여 작동합니다.
+
+
+
+
+
+### 결과
+* 이 프로그램을 실행한 결과 LED가 1초 간격으로 켜지고 꺼지는 것을 확인할 수 있었습니다. 
