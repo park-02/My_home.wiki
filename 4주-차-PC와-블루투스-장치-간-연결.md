@@ -92,7 +92,7 @@ https://github.com/park-02/My_home/assets/163229907/6df94d0d-ca04-4276-8bb4-dc15
 
 ### 실습[2] 내용
 
-* 이 실습에서는 RGB LED 모듈를 사용하여 빨강, 초록, 파랑, 백색 및 끄기 기능을 순환하면서 LED의 색을 변경하는 프로그램입니다. 
+* 이 실습에서는 RGB LED 모듈를 사용하여 빨강, 초록, 파랑, 백색 및 끄기 기능을 순환하면서 LED의 색을 변경하는 프로그램입니다.
 
 ### 준비물
 * ESP32, ESP32 확장 실드, RGB LED 모듈, 점퍼 케이블   
@@ -157,13 +157,166 @@ void loop() {
 ### 실행
 * ESP32 보드를 컴퓨터에 연결합니다.
 * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
-* RGB LED가 빨강, 초록, 파랑, 백색, 그리고 꺼진 순서로 반복하여 색상을 변경하고 LED가 깜박이는 것을4 볼 수 있습니다.
-
-
+* RGB LED가 빨강, 초록, 파랑, 백색, 그리고 꺼진 순서로 반복하여 색상을 변경하고 LED가 깜박이는 것을 볼 수 있습니다.
 
 https://github.com/park-02/My_home/assets/163229907/3bd472cf-3fd2-4d6e-bfdd-6d3ccf86a3a2
 
+### 결과
+* 이 프로그램을 실행한 결과, RGB LED가 빨간색, 초록색, 파란색, 백색, 그리고 LED가 꺼지는 순서로 LED의 색이 변경됩니다. 각 색상은 1초 동안 표시되며, 색상 간 전환은 1초의 딜레이가 있습니다. 이를 통해 LED가 깜박이는 효과를 확인할 수 있습니다.
+
+-------------------------
+
+### 실습[3] 내용
+
+* 이 실습에서는 ESP32 기반의 마이크로컨트롤러를 사용하여 Bluetooth Low Energy (BLE) 통신을 통해 RGB LED를 제어하는 예제입니다. BLE를 통해 스마트폰 또는 다른 BLE 지원 장치에서 RGB LED의 색상을 선택하고 제어할 수 있습니다.
+
+### 준비물
+* ESP32, ESP32 확장 실드, RGB LED 모듈, 점퍼 케이블   
+
+<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
+<img src="https://github.com/park-02/My_home/assets/163229907/8a5d3c1a-18f3-4480-a730-0d416ba8568b" img width="200px" height="100px">
+<img src="https://github.com/park-02/My_home/assets/163229907/7a5e9325-1635-47e8-b5da-4fb233fc5eda" img width="150px" height="100px">
+
+### 회로 연결
+
+<img src="https://github.com/park-02/My_home/assets/163229907/edb0ad62-cc86-4448-b4f9-8e1ffce80727" img width="700px" height="500px">
+
+### 소스코드
+<pre>
+//라이브러리를 가져옵니다.
+#include <BLEDevice.h>
+#include <BLEServer.h>
+#include <BLEUtils.h>
+#include <BLE2902.h>
+//서비스와 특성에 대한 UUID를 정의합니다.
+#define SERVICE_UUID        "4fafc201-1fb5-459e-8fcc-c5c9c331914b"
+#define RGB_CHARACTERISTIC_UUID "beb5483e-36e1-4688-b7f5-ea07361b26a8"
+#define NOTYFY_CHARACTERISTIC_UUID "d501d731-f0f9-4121-a7f6-2c0f959f1583"
+//RGB LED에 사용될 핀 번호를 정의합니다
+#define RED_PIN   4
+#define GREEN_PIN 15
+#define BLUE_PIN  2
+//BLE 관련 객체를 선언합니다.
+BLEServer *pServer; //BLE 서버 객체
+BLEService *pService; // BLE 서비스 객체
+BLECharacteristic *pRGBCharacteristic = NULL; //BLE 특성 객체
+BLECharacteristic* pCharacteristic = NULL; //BLE 특성 객체
+//RGB 값을 저장할 변수들을 초기화합니
+int redValue = 0;
+int greenValue = 0;
+int blueValue = 0;
+//BLE 특성에 대한 콜백 클래스를 정의합니다.
+class MyCallbacks : public BLECharacteristicCallbacks {
+  //특성의 값을 읽어와 RGB 값을 파싱하고 LED를 제어합니다.
+  void onWrite(BLECharacteristic *pCharacteristic) {
+    String value = pCharacteristic->getValue().c_str(); //특성의 값을 문자열로 읽어옵니다.
+
+    // 값이 유효한 경우에만 처리
+    if (value.length() > 0) {
+      // RGB 값을 파싱하여 각각의 변수에 저장
+      int delimiterPos1 = value.indexOf(',');
+      int delimiterPos2 = value.lastIndexOf(',');
+
+      if (delimiterPos1 != -1 && delimiterPos2 != -1 \
+             && delimiterPos2 < value.length() - 1) {
+        redValue = value.substring(0, delimiterPos1).toInt();
+        greenValue = value.substring(delimiterPos1 + 1, delimiterPos2).toInt();
+        blueValue = value.substring(delimiterPos2 + 1).toInt();
+
+        // RGB 값을 LED의 밝기로 변환하여 제어합니다.
+        analogWrite(RED_PIN, 255 - redValue);
+        analogWrite(GREEN_PIN, 255 - greenValue);
+        analogWrite(BLUE_PIN, 255 - blueValue);
+      }
+    }
+  }
+};
+
+void setup() {
+  // BLE 초기화하고 이름을 "RGB LED Control"로 설정합니다
+  BLEDevice::init("RGB LED Control");
+  pServer = BLEDevice::createServer();
+  pService = pServer->createService(SERVICE_UUID);
+  
+  // RGB 특성 생성 및 설정
+  pRGBCharacteristic = pService->createCharacteristic(
+    RGB_CHARACTERISTIC_UUID,
+    BLECharacteristic::PROPERTY_WRITE
+  );  
+  pRGBCharacteristic->setCallbacks(new MyCallbacks());
+
+  // Notify/Indicate 특성 생성 및 설정
+  pCharacteristic = pService->createCharacteristic(
+                      NOTYFY_CHARACTERISTIC_UUID,
+                      BLECharacteristic::PROPERTY_NOTIFY |
+                      BLECharacteristic::PROPERTY_INDICATE
+                    );
+    // Create a BLE Descriptor
+  pCharacteristic->addDescriptor(new BLE2902());
+
+  // 서비스를 서버에 추가
+  pService->start();
+
+  // BLE 광고 시작
+  BLEAdvertising *pAdvertising = pServer->getAdvertising();
+  pAdvertising->start();
+
+    // 모든 핀을 HIGH로 설정하여 LED를 꺼진 상태로 초기화합니다.
+  digitalWrite(RED_PIN, HIGH);
+  digitalWrite(GREEN_PIN, HIGH);
+  digitalWrite(BLUE_PIN, HIGH);
+}
+
+void loop() {
+  // RGB 값을 16진수 형태로 변환하여 Notify
+  char hexValue[8]; 
+  sprintf(hexValue, "#%02X%02X%02X", redValue, greenValue, blueValue);
+  //Notify 특성의 값을 hexValue로 설정합니다.
+  pCharacteristic->setValue(hexValue); 
+  pCharacteristic->notify(); //Notify를 통해 값을 전달합니다.
+
+  delay(100);  // 알림 간격을 조절할 수 있습니다.
+}
+
+</pre>
+
+### 아래는 “nRF Connect for Mobile” 앱을 사용하여 ESP32 연결하는 단계입니다.
+
+1. 먼저 Google Play Store 에서 “nRF Connect for Mobile” 앱을 다운로드하고 설치합니다. (*애플은 안됨*)
+
+<img src="https://github.com/park-02/My_home/assets/163229907/59a4878c-31ec-43a4-8e95-4f2c46ba85eb" img width="300px" height="500px">
+
+
+---------------------------------
+
+2. 앱을 실행한 후, Bluetooth를 활성화합니다.      
+
+<img src="https://github.com/park-02/My_home/assets/163229907/24f1721e-1553-4bec-85f2-5cc7fe227dc6" img width="300px" height="600px">
+<img src="https://github.com/park-02/My_home/assets/163229907/857671cc-b1ac-4809-a4bd-d2477e65648a" img width="300px" height="600px">
+
+--------------------------------------
+
+3. 찾은 ESP32를 탭하여 아래와 같이 연결을 시도합니다.
+
+<img src="https://github.com/park-02/My_home/assets/163229907/46c5b44a-5f84-40de-8d7b-6af66bf3af90" img width="200px" height="550px">
+<img src="https://github.com/park-02/My_home/assets/163229907/649a2b20-f023-4a01-b8b7-52e9b1e7884e" img width="200px" height="550px">
+<img src="https://github.com/park-02/My_home/assets/163229907/2952c1f2-c2b0-44d4-9c7c-26ebe22e9fca" img width="200px" height="550px">
+<img src="https://github.com/park-02/My_home/assets/163229907/19d37a30-bd55-44da-af8c-e36faae593aa" img width="200px" height="550px">
+
+이러한 단계를 따르면 "Serial Bluetooth terminal" 앱을 사용하여 ESP32와 블루투스로 연결할 수 있습니다.
+
+
+
+
+
+
+
+### 실행
+* ESP32 보드를 컴퓨터에 연결합니다.
+* Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
+* 
 
 
 ### 결과
-* 이 프로그램을 실행한 결과, RGB LED가 빨간색, 초록색, 파란색, 백색, 그리고 LED가 꺼지는 순서로 LED의 색이 변경됩니다. 각 색상은 1초 동안 표시되며, 색상 간 전환은 1초의 딜레이가 있습니다. 이를 통해 LED가 깜박이는 효과를 확인할 수 있습니다.
+* .
+
