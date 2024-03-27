@@ -55,11 +55,13 @@ void loop() {
 
 1. “Serial Bluetooth terminal”을 검색하여 설치합니다.
 <img src="https://github.com/park-02/My_home/assets/163229907/524a4d31-2a28-4f99-8af5-84d28daf65c6" img width="500px" height="400px">
+---------------------------------
 
 2 스마트폰의 블루투스설정에서 자신의 ESP-32를 찾아 등록해줍니다.      
 
 <img src="https://github.com/park-02/My_home/assets/163229907/24f1721e-1553-4bec-85f2-5cc7fe227dc6" img width="300px" height="600px">
 <img src="https://github.com/park-02/My_home/assets/163229907/857671cc-b1ac-4809-a4bd-d2477e65648a" img width="300px" height="600px">
+--------------------------------------
 
 3. 
 
