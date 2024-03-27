@@ -182,8 +182,7 @@ https://github.com/park-02/My_home/assets/163229907/3bd472cf-3fd2-4d6e-bfdd-6d3c
 <img src="https://github.com/park-02/My_home/assets/163229907/edb0ad62-cc86-4448-b4f9-8e1ffce80727" img width="700px" height="500px">
 
 ### 소스코드
-<pre>
-//라이브러리를 가져옵니다.
+<pre>//라이브러리를 가져옵니다.
 #include <BLEDevice.h>
 #include <BLEServer.h>
 #include <BLEUtils.h>
@@ -276,9 +275,7 @@ void loop() {
   pCharacteristic->notify(); //Notify를 통해 값을 전달합니다.
 
   delay(100);  // 알림 간격을 조절할 수 있습니다.
-}
-
-</pre>
+}</pre>
 
 ### 아래는 "nRF Connect for Mobile" 앱을 사용하여 ESP32와의 연결하는 단계입니다.
 
@@ -294,8 +291,6 @@ void loop() {
 <img src="https://github.com/park-02/My_home/assets/163229907/fb1c6f9e-0410-49be-a1ac-b92f5801c815" img width="250px" height="550px">
 <img src="https://github.com/park-02/My_home/assets/163229907/7c565d4d-63b4-43c9-aee7-f10d274d749b" img width="250px" height="550px">
 
-
-
 --------------------------------------
 
 3. 찾은 RGB LED 서비스 또는 특성을 사용하여 RGB LED의 색상을 변경하거나 제어할 수 있습니다. 이를 통해 ESP32와의 통신이 올바르게 설정되었는지 확인할 수 있습니다.
@@ -304,6 +299,7 @@ void loop() {
 <img src="https://github.com/park-02/My_home/assets/163229907/a08f0306-b730-448f-a568-e1fa0a871f29" img width="250px" height="550px">
 <img src="https://github.com/park-02/My_home/assets/163229907/f25c9319-6d87-4e75-955c-2f52dabfda54" img width="250px" height="550px">
 
+이러한 단계를 따르면 "nRF Connect for Mobile" 앱을 사용하여 ESP32와의 연결을 쉽게 설정할 수 있습니다.
 
 ### 실행
 * ESP32 보드를 컴퓨터에 연결합니다.
@@ -315,5 +311,5 @@ https://github.com/park-02/My_home/assets/163229907/0ac05b54-70a0-414b-91d9-3c7b
 
 
 ### 결과
-* .
+* 
 
