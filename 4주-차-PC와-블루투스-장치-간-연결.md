@@ -302,11 +302,9 @@ void loop() {
 3. 찾은 ESP32를 탭하여 아래와 같이 연결을 시도합니다.
 
 이러한 단계를 따르면 "Serial Bluetooth terminal" 앱을 사용하여 ESP32와 블루투스로 연결할 수 있습니다.
-
-
-
-
-
+<img src="https://github.com/park-02/My_home/assets/163229907/5ab3eb7e-8255-4292-843d-4fd3d5ed4ee3" img width="250px" height="550px">
+<img src="https://github.com/park-02/My_home/assets/163229907/a08f0306-b730-448f-a568-e1fa0a871f29" img width="250px" height="550px">
+<img src="https://github.com/park-02/My_home/assets/163229907/f25c9319-6d87-4e75-955c-2f52dabfda54" img width="250px" height="550px">
 
 
 ### 실행
