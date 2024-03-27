@@ -64,8 +64,8 @@ void loop() {
 * ESP32 보드를 컴퓨터에 연결합니다.
 * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
 * 
-<img src="https://github.com/park-02/My_home/assets/163229907/24f1721e-1553-4bec-85f2-5cc7fe227dc6" img width="300px" height="700px">
-<img src="https://github.com/park-02/My_home/assets/163229907/857671cc-b1ac-4809-a4bd-d2477e65648a" img width="300px" height="700px">
+<img src="https://github.com/park-02/My_home/assets/163229907/24f1721e-1553-4bec-85f2-5cc7fe227dc6" img width="300px" height="600px">
+<img src="https://github.com/park-02/My_home/assets/163229907/857671cc-b1ac-4809-a4bd-d2477e65648a" img width="300px" height="600px">
 
 ### 결과
 * 이 프로그램을 실행한 결과 LED가 1초 간격으로 켜지고 꺼지는 것을 확인할 수 있었습니다. 
