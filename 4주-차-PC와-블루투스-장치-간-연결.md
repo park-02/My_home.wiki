@@ -313,7 +313,10 @@ https://github.com/park-02/My_home/assets/163229907/0ac05b54-70a0-414b-91d9-3c7b
 
 ## 번외(좋아하는 색깔 출력하기)
 제가 좋아하는 색깔은 보라색입니다. 보라색을 출력하려면 빨간색과 파란색의 혼합으로 만들어집니다. 따라서 보라색을 출력하려면 빨간색과 파란색의 채널을 동시에 활성화해야 합니다.
-https://github.com/park-02/My_home/assets/163229907/074f8834-77e5-4e5d-844c-a316bf5403d0
+
+https://github.com/park-02/My_home/assets/163229907/7e17d5de-86fc-4efd-aefc-f60239cee685
+
+
 
 결론 : 빨간색(255), 녹색(0), 파란색(255)해주면 보라색이 나온다.
 
