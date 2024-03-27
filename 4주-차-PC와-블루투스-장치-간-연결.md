@@ -92,7 +92,7 @@ https://github.com/park-02/My_home/assets/163229907/6df94d0d-ca04-4276-8bb4-dc15
 
 ### 실습[2] 내용
 
-* 이 실습에서는 ESP32를 사용하여 LED를 1초 동안 켜고 1초 동안 끄는 것을 반복하는 프로그램을 작성합니다.
+* 이 실습에서는 RGB LED 모듈를 사용하여 빨강, 초록, 파랑, 백색 및 끄기 기능을 순환하면서 LED의 색을 변경하는 프로그램입니다. 
 
 ### 준비물
 * ESP32, ESP32 확장 실드, RGB LED 모듈, 점퍼 케이블   
@@ -101,14 +101,9 @@ https://github.com/park-02/My_home/assets/163229907/6df94d0d-ca04-4276-8bb4-dc15
 <img src="https://github.com/park-02/My_home/assets/163229907/8a5d3c1a-18f3-4480-a730-0d416ba8568b" img width="200px" height="100px">
 <img src="https://github.com/park-02/My_home/assets/163229907/7a5e9325-1635-47e8-b5da-4fb233fc5eda" img width="150px" height="100px">
 
-
-
 ### 회로 연결
 
 <img src="https://github.com/park-02/My_home/assets/163229907/edb0ad62-cc86-4448-b4f9-8e1ffce80727" img width="700px" height="500px">
-
-
-
 
 ### 소스코드
 <pre>#define RED_PIN 4   // 빨간색 핀
