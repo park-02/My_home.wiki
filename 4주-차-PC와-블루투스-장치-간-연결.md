@@ -97,6 +97,10 @@ https://github.com/park-02/My_home/assets/163229907/6df94d0d-ca04-4276-8bb4-dc15
 ### 준비물
 * ESP32, ESP32 확장 실드, RGB LED 모듈, 점퍼 케이블   
 
+<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
+<img src="https://github.com/park-02/My_home/assets/163229907/8924477c-dcab-4c71-b2a5-3825f9ae0a97" img width="200px" height="100px">
+<img src="https://github.com/park-02/My_home/assets/163229907/7a5e9325-1635-47e8-b5da-4fb233fc5eda" img width="150px" height="100px">
+
 
 ### 회로 연결
 
