@@ -168,7 +168,7 @@ https://github.com/park-02/My_home/assets/163229907/3bd472cf-3fd2-4d6e-bfdd-6d3c
 
 ### 실습[3] 내용
 
-* 이 실습에서는 ESP32 기반의 마이크로컨트롤러를 사용하여 Bluetooth Low Energy (BLE) 통신을 통해 RGB LED를 제어하는 예제입니다. BLE를 통해 스마트폰 또는 다른 BLE 지원 장치에서 RGB LED의 색상을 선택하고 제어할 수 있습니다.
+* 이 실습에서는 Bluetooth Low Energy (BLE) 통신을 통해 RGB LED를 제어하는 예제입니다. BLE를 통해 스마트폰에서 RGB LED의 색상을 선택하고 제어할 수 있습니다.
 
 ### 준비물
 * ESP32, ESP32 확장 실드, RGB LED 모듈, 점퍼 케이블   
