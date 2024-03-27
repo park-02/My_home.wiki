@@ -72,7 +72,9 @@ void loop() {
 <img src="https://github.com/park-02/My_home/assets/163229907/2952c1f2-c2b0-44d4-9c7c-26ebe22e9fca" img width="200px" height="550px">
 <img src="https://github.com/park-02/My_home/assets/163229907/19d37a30-bd55-44da-af8c-e36faae593aa" img width="200px" height="550px">
 
+이러한 단계를 따르면 "Serial Bluetooth terminal" 앱을 사용하여 ESP32와 블루투스로 연결할 수 있습니다.
 
+---------------------------
 
 
 
