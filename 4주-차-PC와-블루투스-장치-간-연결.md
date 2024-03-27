@@ -61,6 +61,16 @@ void loop() {
 <img src="https://github.com/park-02/My_home/assets/163229907/24f1721e-1553-4bec-85f2-5cc7fe227dc6" img width="300px" height="600px">
 <img src="https://github.com/park-02/My_home/assets/163229907/857671cc-b1ac-4809-a4bd-d2477e65648a" img width="300px" height="600px">
 
+3. 
+
+<img src="https://github.com/park-02/My_home/assets/163229907/46c5b44a-5f84-40de-8d7b-6af66bf3af90" img width="300px" height="600px">
+<img src="https://github.com/park-02/My_home/assets/163229907/649a2b20-f023-4a01-b8b7-52e9b1e7884e" img width="300px" height="600px">
+<img src="https://github.com/park-02/My_home/assets/163229907/2952c1f2-c2b0-44d4-9c7c-26ebe22e9fca" img width="300px" height="600px">
+<img src="https://github.com/park-02/My_home/assets/163229907/19d37a30-bd55-44da-af8c-e36faae593aa" img width="300px" height="600px">
+
+
+
+
 
 
 ### 실행
