@@ -25,10 +25,16 @@ Classic Bluetooth는 주로 오디오 및 비디오 스트리밍과 같은 고�
 
 ![zxvzbz](https://github.com/park-02/My_home/assets/163229907/0b452167-f2b8-4b2c-a531-efa592cf7635)
 
+### BLE
+
+BLE(Bluetooth Low Energy)는 저전력 무선 기술로, 주로 에너지 효율적인 디바이스 간의 짧은 범위 통신에 사용됩니다. 주로 IoT 기기와 스마트 홈, 의료 기기, 웨어러블 장치 등에 활용되며, 블루투스 4.0 이상에서 지원되며, Classic Bluetooth와 비교하여 저전력 특성과 빠른 연결 설정 시간을 제공합니다. 어때?
+
+        
 
 
 
-                
+![zvxzxv](https://github.com/park-02/My_home/assets/163229907/8891d262-9914-41fa-9884-87a3c0978889)
+        
   
 
 
