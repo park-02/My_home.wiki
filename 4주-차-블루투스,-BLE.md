@@ -6,6 +6,7 @@
    * Bluetooth 통신 기술
    * Classic Bluetooth
    * BLE
+ * PAN과 LAN
  * 주파수 
 
  * 실습[1]
