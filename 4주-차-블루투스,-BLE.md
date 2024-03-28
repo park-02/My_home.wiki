@@ -1,8 +1,11 @@
 목차
 =======================
- * 무선통신
+
  * Bluetooth
+   * 무선통신
    * Bluetooth 통신 기술
+   * Classic Bluetooth
+   * BLE
  * 실습[1]
  * 실습[2]
  * 실습[3]
