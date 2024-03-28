@@ -31,16 +31,13 @@ Classic Bluetooth는 주로 오디오 및 비디오 스트리밍과 같은 고�
 
 BLE(Bluetooth Low Energy)는 저전력 무선 기술로, 주로 에너지 효율적인 디바이스 간의 짧은 범위 통신에 사용됩니다. 주로 IoT 기기와 스마트 홈, 의료 기기, 웨어러블 장치 등에 활용되며, 블루투스 4.0 이상에서 지원되며, Classic Bluetooth와 비교하여 저전력 특성과 빠른 연결 설정 시간을 제공합니다. 
 
-### 결론
-Classic Bluetooth와 BLE
-
-        
-
-
 
 ![zvxzxv](https://github.com/park-02/My_home/assets/163229907/8891d262-9914-41fa-9884-87a3c0978889)
         
-  
+### 결론
+Classic Bluetooth와 BLE는 모두 Bluetooth 프로토콜을 기반으로 한 무선 통신 기술이지만, 서로 다른 목적과 특성을 갖고 있습니다. 클래식 Bluetooth는 높은 데이터 전송 속도와 전력 소비가 높은 애플리케이션에 적합하며, 반면에 BLE는 저전력 및 단거리 통신이 필요한 IoT와 같은 애플리케이션에 적합합니다.
+        
+
 
 
 
