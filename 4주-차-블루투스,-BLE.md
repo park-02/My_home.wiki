@@ -40,6 +40,7 @@ Classic Bluetooth와 BLE는 모두 Bluetooth 프로토콜을 기반으로 한 �
 
 
 
+![fdghjfj](https://github.com/park-02/My_home/assets/163229907/41417e3b-b15c-4500-8172-67811023b2b1)
 
 
 
