@@ -8,6 +8,17 @@
 블루투스
 =======================
 
+<img src="https://github.com/park-02/My_home/assets/163229907/efacb1bf-8a4c-4927-bb34-fb4921596008" img width="500px" height="400px">
+
+
+
+
+
+
+
+
+
+
 
 실습[1]
 =======================
