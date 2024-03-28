@@ -22,10 +22,9 @@ Bluetooth
 
 
 
+![zxvzbz](https://github.com/park-02/My_home/assets/163229907/0b452167-f2b8-4b2c-a531-efa592cf7635)
 
 
-
-![zvvz](https://github.com/park-02/My_home/assets/163229907/7b081e82-02f3-44e4-93cd-798472685f27)
 
 
                 
