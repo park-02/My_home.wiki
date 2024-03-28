@@ -12,7 +12,7 @@
 ----------------------
 Bluetooth
 =======================
-
+### 무선 통신
 ![zxvsdf](https://github.com/park-02/My_home/assets/163229907/46ed7d03-9aac-468b-b38b-bfb5d5c2b606)
 
 
