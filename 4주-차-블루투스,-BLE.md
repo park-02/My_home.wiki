@@ -6,6 +6,8 @@
    * Bluetooth 통신 기술
    * Classic Bluetooth
    * BLE
+ * 주파수 
+
  * 실습[1]
  * 실습[2]
  * 실습[3]
@@ -28,6 +30,9 @@ Classic Bluetooth는 주로 오디오 및 비디오 스트리밍과 같은 고�
 ### BLE
 
 BLE(Bluetooth Low Energy)는 저전력 무선 기술로, 주로 에너지 효율적인 디바이스 간의 짧은 범위 통신에 사용됩니다. 주로 IoT 기기와 스마트 홈, 의료 기기, 웨어러블 장치 등에 활용되며, 블루투스 4.0 이상에서 지원되며, Classic Bluetooth와 비교하여 저전력 특성과 빠른 연결 설정 시간을 제공합니다. 
+
+### 결론
+Classic Bluetooth와 BLE
 
         
 
