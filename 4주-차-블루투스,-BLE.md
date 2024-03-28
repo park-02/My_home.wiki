@@ -54,6 +54,7 @@ LAN은 지역 영역 네트워크입니다. 단일 건물 또는 학교와 같�
 
 
 
+![dghsdfg](https://github.com/park-02/My_home/assets/163229907/33db34f7-e48a-4f73-9474-6134bef643aa)
 
 
 
