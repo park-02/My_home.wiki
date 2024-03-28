@@ -20,6 +20,7 @@ Bluetooth
 
 ### Classic Bluetooth
 
+Classic Bluetooth는 주로 오디오 및 비디오 스트리밍과 같은 고대역폭 애플리케이션을 위해 설계되었으며, 이를 위해 전력 요구 사항이 더 높은 장치를 지원합니다. 클래식 Bluetooth는 2.4GHz ISM(산업, 과학, 의료) 대역을 사용하며, 최대 데이터 속도는 3Mbps입니다. 이를 통해 높은 품질의 오디오 및 비디오를 전송할 수 있습니다.
 
 
 ![zxvzbz](https://github.com/park-02/My_home/assets/163229907/0b452167-f2b8-4b2c-a531-efa592cf7635)
