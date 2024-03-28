@@ -10,7 +10,7 @@
  * 실습[2]
  * 실습[3]
 ----------------------
-블루투스
+Bluetooth
 =======================
 
 ![zxvsdf](https://github.com/park-02/My_home/assets/163229907/46ed7d03-9aac-468b-b38b-bfb5d5c2b606)
