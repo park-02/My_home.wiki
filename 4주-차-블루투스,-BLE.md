@@ -104,8 +104,10 @@ void loop() {
   }
   delay(20);
 }
-</pre>
--------------
+</pre>   
+* 이 코드에서는 BluetoothSerial 라이브러리를 사용하여 Bluetooth 시리얼 통신을 설정합니다. setup() 함수에서는 Bluetooth 장치를 시작하고, loop() 함수에서는 시리얼 포트에서 Bluetooth로 데이터를 전송하고 Bluetooth에서 시리얼 포트로 데이터를 전송합니다.
+
+---------------------
 ### 아래는 "Serial Bluetooth terminal" 앱을 사용하여 ESP32와 블루투스로 연결하는 단계입니다.
 
 1. 먼저 Google Play Store 에서 "Serial Bluetooth terminal" 앱을 다운로드하고 설치합니다. (*애플은 안됨*)
@@ -207,7 +209,8 @@ void loop() {
   analogWrite(BLUE_PIN, 255);
   delay(1000);
 }
-</pre>
+</pre>    
+* 이 코드에서는 각 색상을 표현하기 위해 각 핀에 대해 analogWrite() 함수를 사용하여 PWM 신호를 보냅니다. 이를 통해 LED의 밝기를 조절하여 색상을 표현할 수 있습니다. 코드에서는 5가지 색을 각각 1초 동안 켜고 끕니다.
 
 ### 실행
 * ESP32 보드를 컴퓨터에 연결합니다.
@@ -330,7 +333,8 @@ void loop() {
   pCharacteristic->notify(); //Notify를 통해 값을 전달합니다.
 
   delay(100);  // 알림 간격을 조절할 수 있습니다.
-}</pre>
+}</pre>    
+* 이 코드를 사용하면 스마트폰 앱 또는 다른 BLE 장치를 사용하여 ESP32를 제어할 수 있습니다. 사용자가 특성을 쓰면 (예 : "255,0,0"과 같은 RGB 값을 포함하는 문자열), 해당 RGB 값에 따라 LED가 제어됩니다. 또한, Notify 특성을 통해 현재의 RGB 값을 지속적으로 알릴 수 있습니다.
 
 ### 아래는 "nRF Connect for Mobile" 앱을 사용하여 ESP32와의 연결하는 단계입니다.
 
