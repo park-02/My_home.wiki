@@ -135,7 +135,8 @@ void loop() {
     analogWrite(ledPin, i); // PWM 신호를 사용하여 LED의 밝기를 조절합니다.
     delay(15);
   }
-}</pre></code>
+}</pre></code>   
+
 이 코드에서는 setup() 함수에서 LED가 연결된 핀을 출력으로 설정하고, loop() 함수에서는 LED의 밝기를 0에서 255까지 점차적으로 증가시킨 후 255부터 0까지 점차적으로 감소시킵니다. 이때 analogWrite() 함수를 사용하여 LED의 밝기를 조절합니다.
 
 ### 실행
@@ -189,7 +190,10 @@ void loop() {
   } else { // 버튼이 눌려져 있지 않다면
     digitalWrite(ledPin, LOW); // LED를 끄기
   }
-}</pre></code>
+}</pre></code>  
+이 코드에서는 setup() 함수에서 LED 핀을 출력으로 설정하고, 버튼 핀을 입력으로 설정합니다. 그리고 loop() 함수에서는 버튼의 상태를 읽어와서 버튼이 눌려져 있으면 LED를 켜고, 그렇지 않으면 LED를 끕니다.  
+
+
 
 ### 실행
 * ESP32 보드를 컴퓨터에 연결합니다.
@@ -255,7 +259,8 @@ void loop() {
   potValue = analogRead(potPin); // 가변 저항의 값을 읽어옴
   analogWrite(ledPin, map(potValue, 0, 405, 0, 255)); // LED 밝기를 가변 저항의 값에 따라 조절
   delay(500); // 0.5초 딜레이
-}</pre></code>
+}</pre></code>   
+이 코드에서는 setup() 함수에서 LED 핀을 출력으로 설정하고, 가변 저항 핀을 입력으로 설정합니다. 그리고 loop() 함수에서는 가변 저항의 값을 읽어와서 LED의 밝기를 조절합니다. 가변 저항의 값은 analogRead() 함수를 사용하여 읽어오며, LED의 밝기는 map() 함수를 사용하여 가변 저항의 값을 0부터 405까지의 범위에서 0부터 255까지의 PWM 값으로 변환하여 조절합니다. 0.5초마다 LED의 밝기가 업데이트됩니다.
 
 ### 실행
 * ESP32 보드를 컴퓨터에 연결합니다.
