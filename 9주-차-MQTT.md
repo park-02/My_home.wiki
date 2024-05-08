@@ -165,16 +165,17 @@ ESP32와 능동부저를 다음과 같이 연결합니다
 
 ### 소스코드
 
-<img src="https://github.com/park-02/My_home/assets/163229907/f780b631-e7fd-4681-bde7-9ede0f4d4a6b" img width="700px" height="700px">
+
+![image](https://github.com/park-02/My_home/assets/163229907/35ed32f7-a8e0-4d39-9622-c56e185f0ada)
 
 
 ### 실행
   * ESP32 보드를 컴퓨터에 연결합니다.
   * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
-![image](https://github.com/park-02/My_home/assets/163229907/7b749772-c690-4682-b656-d4a3eec9a117)
+
 
 ### 결과
-
+ESP32 보드에서 부저 소리가 들릴 것입니다. 부저가 1초 간격으로 켜지고 꺼지는 것을 확인할 수 있습니다.
 
 
 ![image](https://github.com/park-02/My_home/assets/163229907/bd3ad2c7-7c46-470b-a307-9948ea950649)
