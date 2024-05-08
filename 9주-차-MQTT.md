@@ -134,7 +134,47 @@ ESP32와 초음파 센서를 다음과 같이 연결합니다
 위의 실행 결과는 시리얼 모니터에 표시된 센서로부터의 측정값입니다.
 이는 초음파 센서가 성공적으로 거리를 측정하고, ESP32가 이를 시리얼 모니터에 출력합니다.
 
-
 -----------------------------------
+
+## 실습[2]
+
+### 실습 내용
+
+이번 실습에서는 ESP32를 사용하여 초음파 센서를 제어하고 거리를 측정하는 실습입니다.
+
+### 준비물 
+
+ESP32, ESP32 확장 실드, 능동부저
+
+
+<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
+<img src="https://github.com/park-02/My_home/assets/163229907/15d50b50-294e-411e-9fa7-d3d8c89b3a71" img width="100px" height="200px">
+<img src="https://github.com/park-02/My_home/assets/163229907/7a5e9325-1635-47e8-b5da-4fb233fc5eda" img width="150px" height="100px">
+
+
+### 회로 연결
+
+ESP32와 능동부저를 다음과 같이 연결합니다
+
+능동부저 S 핀 -> D2 S   
+능동부저 V(+) 핀 -> D2 V(+)   
+능동부저 G(-) 핀 -> D2 G(-)    
+  
+
+<img src="https://github.com/park-02/My_home/assets/163229907/76a057a2-a179-4f9c-810d-8519ea76ff70" img width="700px" height="700px">
+
+### 소스코드
+
+<img src="https://github.com/park-02/My_home/assets/163229907/f780b631-e7fd-4681-bde7-9ede0f4d4a6b" img width="700px" height="700px">
+
+
+### 실행
+  * ESP32 보드를 컴퓨터에 연결합니다.
+  * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
+![image](https://github.com/park-02/My_home/assets/163229907/7b749772-c690-4682-b656-d4a3eec9a117)
+
+### 결과
+
+
 
 ![image](https://github.com/park-02/My_home/assets/163229907/bd3ad2c7-7c46-470b-a307-9948ea950649)
