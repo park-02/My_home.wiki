@@ -181,5 +181,3 @@ https://github.com/park-02/My_home/assets/163229907/dc0a0ea8-e8ab-49d0-8b6d-43b4
 ### 결과
 ESP32 보드에서 부저 소리가 들릴 것입니다. 부저가 1초 간격으로 켜지고 꺼지는 것을 확인할 수 있습니다.
 
-
-![image](https://github.com/park-02/My_home/assets/163229907/bd3ad2c7-7c46-470b-a307-9948ea950649)
