@@ -99,7 +99,11 @@ NeoIDM은 MQTT와 CoAP를 모두 지원하는 IoT 플랫폼으로, 사용자는 
 
 # MQTT 추가설명
 
+## MQTT
+MQTT(Message Queueing Telemetry Transport)는 발행-구독(Publish-Subscribe) 기반의 메시지 송수신 프로토콜으로, 2016년 국제 표준화되었습니다. 이는 IoT와 같은 제한된 환경이나 대규모 트래픽 전송에 적합합니다. TCP/IP 위에서 동작하지만 매우 가벼우며, 통신 제약을 효과적으로 해결해줍니다. 이로 인해 Facebook Messenger와 우아한형제들(배달의 민족 서비스 기업) 등에서도 사용되었습니다. 그러나 가벼운 만큼 메시지 유형이나 서비스 품질(QoS)에는 제약이 있습니다.
 
+
+## MQTT 특징
 
 
 ## 실습[1]
