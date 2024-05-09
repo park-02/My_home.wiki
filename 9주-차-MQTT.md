@@ -114,8 +114,8 @@ NeoIDM은 MQTT와 CoAP를 모두 지원하는 IoT 플랫폼으로, 사용자는 
 
 ### 적합한 사용 사례
 
-MQTT : 실시간 기기 모니터링, 홈 자동화, 경량 IoT 통신
-HTTP : 웹 페이지 요청, 대형 파일 전송, RESTful API 통신
+* MQTT : 실시간 기기 모니터링, 홈 자동화, 경량 IoT 통신
+* HTTP : 웹 페이지 요청, 대형 파일 전송, RESTful API 통신
 
 
 # MQTT 추가설명
