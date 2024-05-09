@@ -127,6 +127,18 @@ ESP32와 초음파 센서를 다음과 같이 연결합니다
 
 <img src="https://github.com/park-02/My_home/assets/163229907/f780b631-e7fd-4681-bde7-9ede0f4d4a6b" img width="700px" height="700px">
 
+* digitalWrite(trigPin, LOW); : 트리거 핀을 LOW로 초기화합니다.   
+* delayMicroseconds(2); : 2 마이크로 초 대기합니다.  
+* digitalWrite(trigPin, HIGH); : 트리거 핀을 HIGH로 설정하여 초음파를 송신합니다.
+* delayMicroseconds(10);: 10 마이크로 초 동안 송신합니다.
+* digitalWrite(trigPin, LOW); : 초음파 송신을 종료합니다.
+* duration = pulseIn(echoPin, HIGH); : 에코 핀에서 초음파의 왕복 시간을 측정합니다.
+* 거리를 계산하고 인치로 변환하여 시리얼 모니터에 출력합니다.
+
+
+
+
+
 
 ### 실행
   * ESP32 보드를 컴퓨터에 연결합니다.
@@ -171,6 +183,11 @@ ESP32와 능동부저를 다음과 같이 연결합니다
 
 
 ![image](https://github.com/park-02/My_home/assets/163229907/35ed32f7-a8e0-4d39-9622-c56e185f0ada)
+
+* digitalWrite(buzzerPin, HIGH); : buzzerPin에 HIGH(전압이 가해진 상태)를 설정하여 부저를 켭니다.   
+* delay(500);: 0.5초 동안 기다립니다.   
+* digitalWrite(buzzerPin, LOW); : buzzerPin에 LOW(전압이 가해지지 않은 상태)를 설정하여 부저를 끕니다.   
+* delay(1000); : 1초 동안 기다립니다.   
 
 
 ### 실행
