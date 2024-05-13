@@ -384,10 +384,24 @@ ESP32와 능동부저를 다음과 같이 연결합니다
 ## "IoT MQTT Panel" 
 * 점 세 개 클릭하여 “Add new dashboard”를 선택해 줍니다.
 
-<img src="https://github.com/park-02/My_home/assets/163229907/aa5bf370-263e-41ed-8f83-d93c49c75a7d" img width="300px" height="600px">
+<img src="https://github.com/park-02/My_home/assets/163229907/ab40502d-991d-4d6e-a755-2ccd52cae6e8" img width="300px" height="600px">
 
 * 대시보드 이름 입력하고 ‘CREATE’버튼을 클릭해 줍니다.
-<img src="https://github.com/park-02/My_home/assets/163229907/5fdad4bf-f1a1-4126-923d-6f85bb1874b6" img width="300px" height="600px">
+<img src="https://github.com/park-02/My_home/assets/163229907/8309a067-65b0-4a37-8bef-5e562d6d0b96" img width="300px" height="600px">
+
+* ‘Add Panel’을 클릭하고 ‘Switch’를 추가하여 줍니다.
+<img src="https://github.com/park-02/My_home/assets/163229907/814785f8-c090-4526-804d-d78a7f4625b5" img width="300px" height="600px">
+
+<img src="https://github.com/park-02/My_home/assets/163229907/45409215-bbc0-4b47-be51-f33eae69ac4b" img width="300px" height="600px">
+
+* “Topic”값을 “user1/esp32/buzzer”로 합니다.
+
+<img src="https://github.com/park-02/My_home/assets/163229907/812b85f7-99e7-4f90-901e-f5734940febd" img width="300px" height="600px">
+
+* on하면 “user1/esp32/buzzer 1” 메시지가 전달되고 부저가 울립니다. off하면 “user1/esp32/buzzer 0” 메시지가 전달되고 부저가 꺼집니다.
+
+
+![image](https://github.com/park-02/My_home/assets/163229907/24b72163-ce00-460d-b356-d949df7f6a7d)
 
 ### 실행
   * ESP32 보드를 컴퓨터에 연결합니다.
