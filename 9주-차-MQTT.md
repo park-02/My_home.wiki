@@ -398,26 +398,20 @@ ESP32와 능동부저를 다음과 같이 연결합니다
 
 <img src="https://github.com/park-02/My_home/assets/163229907/812b85f7-99e7-4f90-901e-f5734940febd" img width="300px" height="600px">
 
-* on하면 “user1/esp32/buzzer 1” 메시지가 전달되고 부저가 울립니다. off하면 “user1/esp32/buzzer 0” 메시지가 전달되고 부저가 꺼집니다.
-
-
-![image](https://github.com/park-02/My_home/assets/163229907/24b72163-ce00-460d-b356-d949df7f6a7d)
 
 ### 실행
   * ESP32 보드를 컴퓨터에 연결합니다.
   * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
 
-![image](https://github.com/park-02/My_home/assets/163229907/24d47c23-48a4-4bc1-8aa3-29dbb74308fa)
-
 
 https://github.com/park-02/My_home/assets/163229907/493e206b-dd9c-4830-b357-edd4486603cf
 
 
-
-
-
 ### 결과   
 
+* on하면 “user1/esp32/buzzer 1” 메시지가 전달되고 부저가 울립니다. off하면 “user1/esp32/buzzer 0” 메시지가 전달되고 부저가 꺼집니다.
+
+![image](https://github.com/park-02/My_home/assets/163229907/24d47c23-48a4-4bc1-8aa3-29dbb74308fa)
 
 
 
