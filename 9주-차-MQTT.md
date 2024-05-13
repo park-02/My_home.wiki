@@ -216,6 +216,85 @@ ESP32와 초음파 센서를 다음과 같이 연결합니다
 
 -----------------------------------
 ## 실습[2]
+
+### 실습 내용
+
+이번 실습에서는 초음파 센서 데이터를 발행하는 Publisher를 만드는 실습입니다. (원래 "MQTT Dashboard"앱으로 실습 해야하는데 사라져서 "IoT MQTT Panel"에서 실습을 진행 해보겠습니다.)
+
+### 준비물 
+
+ESP32, ESP32 확장 실드, 초음파 센서
+
+<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
+<img src="https://github.com/park-02/My_home/assets/163229907/5f1c7cde-311f-4dee-87d2-738a872fbc41" img width="200px" height="100px">
+<img src="https://github.com/park-02/My_home/assets/163229907/7a5e9325-1635-47e8-b5da-4fb233fc5eda" img width="150px" height="100px">
+
+
+### 회로 연결
+
+ESP32와 초음파 센서를 다음과 같이 연결합니다
+
+초음파 센서 VCC 핀 -> ESP32 5V 핀  
+초음파 센서 Trig 핀 -> ESP32 GPIO 핀 (예: GPIO 12)   
+초음파 센서 Echo 핀 -> ESP32 GPIO 핀 (예: GPIO 14)   
+초음파 센서 GND 핀 -> ESP32 GND 핀   
+
+<img src="https://github.com/park-02/My_home/assets/163229907/44b2ec74-2a95-4f4a-93ab-cce5041da4ef" img width="700px" height="700px">
+
+### 소스코드
+
+![1111111](https://github.com/park-02/My_home/assets/163229907/94de1c06-a18e-45b3-8b11-6d3b44c6e76a)
+
+![2222222222222](https://github.com/park-02/My_home/assets/163229907/0fa06e5b-94bf-4a64-8da7-1e9ffccc653e)
+
+![3333333333333](https://github.com/park-02/My_home/assets/163229907/025b4793-d654-4570-82eb-86e032e6bc37)
+
+## 라이브러리 설치
+* “PubSubClient by Nick O’Leary”를 검색하고 설치합니다. 
+
+![123](https://github.com/park-02/My_home/assets/163229907/3cae371d-d90b-445c-883e-ed49ccabe042)
+
+## "IoT MQTT Panel" 
+
+* Play Store에서 검색하여 IoT MQTT Panel 앱을 찾습니다. 앱을 설치하고 실행하여 MQTT에 연결할 수 있습니다. 
+
+<img src="https://github.com/park-02/My_home/assets/163229907/fc305867-a359-4a0b-80b8-198775bdfcf5" img width="300px" height="600px">
+
+
+* 앱을 열면 MQTT 브로커 연결 설정을 먼저 해야 합니다.
+<img src="https://github.com/park-02/My_home/assets/163229907/327f2c52-8525-4b5c-a675-a8e7e31163c7" img width="300px" height="600px">
+
+
+<img src="https://github.com/park-02/My_home/assets/163229907/4333410d-b77d-4b9b-8de2-72bc0a95bbdf" img width="300px" height="600px">
+
+<img src="https://github.com/park-02/My_home/assets/163229907/0725c40d-7351-4868-848e-be8911cd081e" img width="300px" height="600px">
+
+* ‘ADD PANNEL’을 눌러 ‘Text Log’ 을 추가해 줍니다.
+
+<img src="https://github.com/park-02/My_home/assets/163229907/b3210ad4-2439-49c1-a8eb-38441cfac413" img width="300px" height="600px">
+
+<img src="https://github.com/park-02/My_home/assets/163229907/dd4e116f-f650-470d-ae35-3d455bc05e8b" img width="300px" height="600px">
+
+* 판넬 이름, 구독할 Topic이름 정보 등을 설정하고 ‘CREATE’버튼을 클릭해 줍니다.
+
+<img src="https://github.com/park-02/My_home/assets/163229907/84158c23-b1ed-40b2-9a12-8f1fa49a1fc8" img width="300px" height="600px">
+<img src="https://github.com/park-02/My_home/assets/163229907/9999634a-c4c4-412a-8020-03c059849431" img width="300px" height="600px">
+
+
+### 실행
+  * ESP32 보드를 컴퓨터에 연결합니다.
+  * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
+
+![KakaoTalk_20240513_223405470](https://github.com/park-02/My_home/assets/163229907/3b5a7da4-0007-41ef-9434-c74a4927a9a6)
+
+
+https://github.com/park-02/My_home/assets/163229907/0f2504b2-a75f-4dbf-a1c0-df56a140e5bd
+
+
+### 결과
+
+* 초음파 센서 거리 값 변화를 "IoT MQTT Panel" 앱에서 확인할 수 있습니다.
+
 ----------------------------
 ## 실습[3]
 
@@ -270,6 +349,63 @@ ESP32 보드에서 부저 소리가 들릴 것입니다. 부저가 1초 간격�
 
 ---------------------------
 ## 실습[4]
+
+### 실습 내용
+
+이번 실습에서는 능동 부저 제어 실습입니다.
+
+### 준비물 
+
+ESP32, ESP32 확장 실드, 능동부저
+
+
+<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
+<img src="https://github.com/park-02/My_home/assets/163229907/15d50b50-294e-411e-9fa7-d3d8c89b3a71" img width="100px" height="200px">
+<img src="https://github.com/park-02/My_home/assets/163229907/7a5e9325-1635-47e8-b5da-4fb233fc5eda" img width="150px" height="100px">
+
+
+### 회로 연결
+
+ESP32와 능동부저를 다음과 같이 연결합니다
+
+능동부저 S 핀 -> D2 S   
+능동부저 V(+) 핀 -> D2 V(+)   
+능동부저 G(-) 핀 -> D2 G(-)    
+  
+
+<img src="https://github.com/park-02/My_home/assets/163229907/76a057a2-a179-4f9c-810d-8519ea76ff70" img width="700px" height="700px">
+
+### 소스코드
+
+![111111111111111](https://github.com/park-02/My_home/assets/163229907/a24bf72c-8f24-4e99-93af-cd20d986a342)
+
+![2222222222222](https://github.com/park-02/My_home/assets/163229907/6bb62393-49bf-4ed4-be2d-c7f88aea1a3f)
+
+## "IoT MQTT Panel" 
+* 점 세 개 클릭하여 “Add new dashboard”를 선택해 줍니다.
+
+<img src="https://github.com/park-02/My_home/assets/163229907/aa5bf370-263e-41ed-8f83-d93c49c75a7d" img width="300px" height="600px">
+
+* 대시보드 이름 입력하고 ‘CREATE’버튼을 클릭해 줍니다.
+<img src="https://github.com/park-02/My_home/assets/163229907/5fdad4bf-f1a1-4126-923d-6f85bb1874b6" img width="300px" height="600px">
+
+### 실행
+  * ESP32 보드를 컴퓨터에 연결합니다.
+  * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
+
+![image](https://github.com/park-02/My_home/assets/163229907/24d47c23-48a4-4bc1-8aa3-29dbb74308fa)
+
+
+https://github.com/park-02/My_home/assets/163229907/493e206b-dd9c-4830-b357-edd4486603cf
+
+
+
+
+
+### 결과   
+
+
+
 
 ---------------------------
 ## 후기
