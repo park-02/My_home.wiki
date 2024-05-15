@@ -55,17 +55,35 @@
 ![123123](https://github.com/park-02/My_home/assets/163229907/b162b743-72a7-476f-983d-7868976f62d6)
 ![123123](https://github.com/park-02/My_home/assets/163229907/1d738976-e201-46cb-992e-3526fba8e2f4)
 
-* 2 
+* 2 익명(Anonymous) 방식을 선택하고 사용 설정을 On하여 줍니다.
 
 ![123123](https://github.com/park-02/My_home/assets/163229907/f7d1b8ee-21f5-4438-b51e-9c5da7dfac9a)
 ![123123](https://github.com/park-02/My_home/assets/163229907/8e577e52-0dc7-46e6-a3fd-b51b7390fd65)
 
+### WEB API KEY 받기
+
+* 1 "프로젝트 설정"으로 이동합니다. 탭에서 웹 API 키를 확인하고 복사해 둡니다.
+
+![123123](https://github.com/park-02/My_home/assets/163229907/04c86513-8879-443a-84b8-8692a875b255)
+![123123](https://github.com/park-02/My_home/assets/163229907/e0730509-d088-49de-bdd6-03dba2ad808c)
+
+### 라이브러리 설치
+
+* 1 “Firebase ESP32 Client by Mobizt”를 검색하고 설치합니다.
+
+## 준비물
+
+## 소스코드
+
+![123123](https://github.com/park-02/My_home/assets/163229907/21ebb74b-569f-4d50-a61d-526ab7c8aede)
+
+![123123](https://github.com/park-02/My_home/assets/163229907/b0c0e904-c468-42bf-8df7-440ac9152580)
+
+![123123](https://github.com/park-02/My_home/assets/163229907/2c1f4174-50f3-480f-9509-bbaa501b1141)
 
 
 
 
+## 실행
 
-
-
-
-
+## 결과
