@@ -153,6 +153,7 @@ https://github.com/park-02/My_home/assets/163229907/b5ae1210-824d-4383-96ca-c65a
 
 ## 결과
 시리얼 모니터를 열고 값을 확인해보면, 빛 감지 센서를 가렸을 때 값이 감소하고, 빛을 비추어주면 값이 증가하는 것을 볼 수 있습니다.
+
 -------------------------------------
 
 # 실습[3]
@@ -235,18 +236,18 @@ Firebase 실시간 데이터베이스의 "room1" 폴더에 20초마다 새로운
 
 ![444444444444](https://github.com/park-02/My_home/assets/163229907/0276291a-5907-4001-9d0e-fa4f5ab78372)
 
-위에 코드에 script를 복사 한 코드를 
-
-![KakaoTalk_20240516_023812633](https://github.com/park-02/My_home/assets/163229907/b5a567f9-67ca-45ac-9267-7abed772ea0a)
-
-아래 코드에 붙여넣기하면 
-
-![KakaoTalk_20240516_024003818](https://github.com/park-02/My_home/assets/163229907/bcaf4151-c0f7-43b1-976b-ab9bc5ac1b39)
 
 ## 실행
 
-* ESP32 보드를 컴퓨터에 연결합니다.
-* Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
+아래에 코드는 자신의 Firebase 앱 정보로 업데이트 하는 코드입니다. 그 코드를 복사 하여
+
+![KakaoTalk_20240516_023812633](https://github.com/park-02/My_home/assets/163229907/b5a567f9-67ca-45ac-9267-7abed772ea0a)
+
+아래 index코드에 자신의 Firebase 앱 정보로 업데이트 하는 코드를 붙여넣기하면
+
+![KakaoTalk_20240516_024003818](https://github.com/park-02/My_home/assets/163229907/bcaf4151-c0f7-43b1-976b-ab9bc5ac1b39)
+
+데이터가 실시간으로 업데이트되는 웹 페이지가 만들어 집니다.
 
 ![KakaoTalk_20240516_023716523](https://github.com/park-02/My_home/assets/163229907/37a38d14-67cd-4fdd-a615-85755cc9b79a)
 
