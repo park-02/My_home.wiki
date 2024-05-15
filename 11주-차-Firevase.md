@@ -236,9 +236,11 @@ Firebase 실시간 데이터베이스의 "room1" 폴더에 20초마다 새로운
 ![444444444444](https://github.com/park-02/My_home/assets/163229907/0276291a-5907-4001-9d0e-fa4f5ab78372)
 
 위에 코드에 script를 복사 한 코드를 
+
 ![KakaoTalk_20240516_023812633](https://github.com/park-02/My_home/assets/163229907/b5a567f9-67ca-45ac-9267-7abed772ea0a)
 
-붙여넣기하면 
+아래 코드에 붙여넣기하면 
+
 ![KakaoTalk_20240516_024003818](https://github.com/park-02/My_home/assets/163229907/bcaf4151-c0f7-43b1-976b-ab9bc5ac1b39)
 
 ## 실행
@@ -250,8 +252,8 @@ Firebase 실시간 데이터베이스의 "room1" 폴더에 20초마다 새로운
 
 
 ## 결과
-chrome 등브라우저 창에서 열어줍니다. 
-ESP32에서 보내서 Firebase에 저장되는 데이터들이 실시간으로 그래프로 그려지는 것을 관찰할 수 있습니다.
+chrome 등 웹 브라우저 창을 열어줍니다. 
+ESP32에서 Firebase에 전송된 데이터가 실시간으로 업데이트되는 그래프를 확인할 수 있습니다.
 
 # 실습[4-1] 호스팅
 
