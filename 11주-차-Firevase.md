@@ -9,7 +9,7 @@
 
 ## 실습 내용
 
-Firebase Realtime Database를 사용하여 ESP32와 통신하고, 외부에서 데이터를 제어하여 내장 LED를 켜고 끄는 것을 목표로 하였습니다.
+이번 실습에서는 Firebase Realtime Database를 사용하여 ESP32와 통신하고, 외부에서 데이터를 제어하여 내장 LED를 켜고 끄는 실습입니다.
 
 ### Firebase 프로젝트 만들기
 * 1 Firebase 콘솔(https://console.firebase.google.com/) 에 Google 계정을 사용하여 회원가입합니다.
@@ -112,6 +112,7 @@ Firebase Realtime Database와 ESP32를 연결하여 데이터를 읽고 내장 L
 # 실습[2]
 
 ## 실습 내용
+이번 실습에서는 빛 감지 센서 값을 일정 시간 간격으로 읽어오는 실습입니다.
 
 ## 준비물
 
@@ -120,8 +121,6 @@ Firebase Realtime Database와 ESP32를 연결하여 데이터를 읽고 내장 L
 <img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="200px">
 <img src="https://github.com/park-02/My_home/assets/163229907/f13e043e-135b-4b50-9222-ccbe89a57adc" img width="200px" height="150px">
 <img src="https://github.com/park-02/My_home/assets/163229907/7a5e9325-1635-47e8-b5da-4fb233fc5eda" img width="200px" height="150px">
-
-ESP32 실드
 
 
 ## 회로연결
@@ -137,8 +136,6 @@ S:D34  -   VCC
 ## 소스코드
 
 ![44444444444](https://github.com/park-02/My_home/assets/163229907/2cb0aa30-df7a-40b7-af87-7a456eb104f0)
-
-
 
 ## 실행
 
@@ -164,11 +161,22 @@ https://github.com/park-02/My_home/assets/163229907/b5ae1210-824d-4383-96ca-c65a
 
 ## 준비물
 
-* ESP32, ESP32 확장 실드
+* ESP32, ESP32 확장 실드, 빛 감지 센서
 
-<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
+<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="200px">
+<img src="https://github.com/park-02/My_home/assets/163229907/f13e043e-135b-4b50-9222-ccbe89a57adc" img width="200px" height="150px">
+<img src="https://github.com/park-02/My_home/assets/163229907/7a5e9325-1635-47e8-b5da-4fb233fc5eda" img width="200px" height="150px">
+
 
 ## 회로연결
+
+<img src="https://github.com/park-02/My_home/assets/163229907/0fb1b23f-d741-491c-8f36-f746c9e8a1c3" img width="800px" height="650px">
+
+ESP32  - Light Sensor         
+          
+S:D34  -   VCC                 
+  V    -    V         
+  G    -    G        
 
 
 ## 소스코드
