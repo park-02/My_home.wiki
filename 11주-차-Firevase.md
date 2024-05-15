@@ -118,8 +118,14 @@ Firebase Realtime Database와 ESP32를 연결하여 데이터를 읽고 내장 L
 * ESP32, ESP32 확장 실드
 
 <img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
+<img src="https://github.com/park-02/My_home/assets/163229907/f13e043e-135b-4b50-9222-ccbe89a57adc" img width="300px" height="150px">
+
+
 
 ## 회로연결
+
+<img src="https://github.com/park-02/My_home/assets/163229907/0fb1b23f-d741-491c-8f36-f746c9e8a1c3" img width="800px" height="650px">
+
 
 
 ## 소스코드
