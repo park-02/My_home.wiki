@@ -6,3 +6,5 @@
 * 실습[4]
 ------------------------
 ## 실습[1]
+
+*1 Firebase 콘솔(https://console.firebase.google.com)에 Google 계정을 사용하여 회원가입합니다.
