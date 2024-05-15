@@ -71,7 +71,14 @@
 
 * 1 “Firebase ESP32 Client by Mobizt”를 검색하고 설치합니다.
 
+![123123](https://github.com/park-02/My_home/assets/163229907/4a9adf46-1535-4dd9-8072-dd241d559774)
+
+
 ## 준비물
+
+* ESP32, ESP32 확장 실드
+
+<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
 
 ## 소스코드
 
@@ -85,5 +92,9 @@
 
 
 ## 실행
+
+* ESP32 보드를 컴퓨터에 연결합니다.
+* Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
+
 
 ## 결과
