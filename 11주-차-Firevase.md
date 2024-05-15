@@ -125,13 +125,13 @@ Firebase Realtime Database와 ESP32를 연결하여 데이터를 읽고 내장 L
 
 ## 회로연결
 
-<img src="https://github.com/park-02/My_home/assets/163229907/0fb1b23f-d741-491c-8f36-f746c9e8a1c3" img width="800px" height="650px">
+ESP32와 Light Sensor를 다음과 같이 연결합니다.         
 
-ESP32  - Light Sensor         
-          
-S:D34  -   VCC                 
-  V    -    V         
-  G    -    G          
+Light Sensor S  -> ESP32 S:D34       
+Light Sensor V  -> ESP32 V       
+Light Sensor G -> ESP32 G  
+
+<img src="https://github.com/park-02/My_home/assets/163229907/0fb1b23f-d741-491c-8f36-f746c9e8a1c3" img width="800px" height="650px">
 
 ## 소스코드
 
@@ -152,12 +152,14 @@ https://github.com/park-02/My_home/assets/163229907/b5ae1210-824d-4383-96ca-c65a
 
 
 ## 결과
-
+시리얼 모니터를 열고 값을 확인해보면, 빛 감지 센서를 가렸을 때 값이 감소하고, 빛을 비추어주면 값이 증가하는 것을 볼 수 있습니다.
 -------------------------------------
 
 # 실습[3]
 
 ## 실습 내용
+
+이번 실습은 ESP32의 타임스탬프를 사용하여 Firebase 실시간 데이터베이스에 데이터 로깅하는 법을 알아보는 실습입니다.
 
 ## 준비물
 
@@ -170,60 +172,88 @@ https://github.com/park-02/My_home/assets/163229907/b5ae1210-824d-4383-96ca-c65a
 
 ## 회로연결
 
+
+ESP32와 Light Sensor를 다음과 같이 연결합니다.         
+
+Light Sensor S  -> ESP32 S:D34       
+Light Sensor V  -> ESP32 V       
+Light Sensor G -> ESP32 G        
+
 <img src="https://github.com/park-02/My_home/assets/163229907/0fb1b23f-d741-491c-8f36-f746c9e8a1c3" img width="800px" height="650px">
 
-ESP32  - Light Sensor         
-          
-S:D34  -   VCC                 
-  V    -    V         
-  G    -    G        
-
-
+   
 ## 소스코드
 
+![111111111111111](https://github.com/park-02/My_home/assets/163229907/c235e426-883e-47cd-8e4b-9396ea2e3b5e)
 
+![2222222222222](https://github.com/park-02/My_home/assets/163229907/33a621a9-c209-469b-b093-80be36ea63d0)
 
+![33333333333](https://github.com/park-02/My_home/assets/163229907/d9d2c50f-c24f-4c0a-a619-4508ee378cda)
 
 ## 실행
 
 * ESP32 보드를 컴퓨터에 연결합니다.
 * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
 
+![KakaoTalk_20240516_021752253](https://github.com/park-02/My_home/assets/163229907/2a61c014-95a9-4c4c-8f16-ce09d29db799)
 
+![KakaoTalk_20240516_021812670](https://github.com/park-02/My_home/assets/163229907/99927b1d-7e96-4af3-a133-d05d81b31659)
 
 ## 결과
+Firebase 실시간 데이터베이스의 "room1" 폴더에 20초마다 새로운 노드가 생성되는 것을 확인할 수 있었습니다.
 
 -----------------------------------------
-
 
 # 실습[4]
 
 ## 실습 내용
-
-## 준비물
-
-* ESP32, ESP32 확장 실드
-
-<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
-
-## 회로연결
+이 실습에서는 ESP32로부터 시간대별로 저장된 빛 센서의 변화량을 실시간으로 표시하는 앱을 만드는 실습입니다.
 
 
-## 소스코드
+## 앱 등록하기
 
+* 1 “ESP32-LIGHT-SENSOR” 프로젝트를 클릭합니다.
+![KakaoTalk_20240516_022017492](https://github.com/park-02/My_home/assets/163229907/86e8584f-1572-4c0e-8023-c695cdf8d6d1)
 
+* 2 웹 앱 아이콘을 선택하여 앱 설정으로 들어갑니다.
+![KakaoTalk_20240516_022043952](https://github.com/park-02/My_home/assets/163229907/0b1169f4-b1e5-476e-9228-df5477196f30)
 
+* 3 앱 이름을 정해 주고 "Register app" 버튼을 클랙해 줍니다.
+![KakaoTalk_20240516_022119516](https://github.com/park-02/My_home/assets/163229907/fce2e6e9-cdf7-476d-b903-6e877c0359a9)
+
+* 4 "<script> 태그 사용" 을 선택해 줍니다. 그리고 아래에 나타나는 script는 복사합니다. 나중에 html파일 작성 시에 필요합니다.
+
+![KakaoTalk_20240516_022227752](https://github.com/park-02/My_home/assets/163229907/350eb644-8e92-49c5-8801-37ba8c4cdf84)
+
+## 소스코드 
+
+![1111111111111](https://github.com/park-02/My_home/assets/163229907/c5c8e043-5820-439a-997a-bdbf902af913)
+
+![222222222222](https://github.com/park-02/My_home/assets/163229907/2998f91f-3170-4bdd-94bd-a3155246f72d)
+
+![33333333333333](https://github.com/park-02/My_home/assets/163229907/debf6bdc-d704-44b9-ac31-5de1db96b3fe)
+
+![444444444444](https://github.com/park-02/My_home/assets/163229907/0276291a-5907-4001-9d0e-fa4f5ab78372)
+
+위에 코드에 script를 복사 한 코드를 
+![KakaoTalk_20240516_023812633](https://github.com/park-02/My_home/assets/163229907/b5a567f9-67ca-45ac-9267-7abed772ea0a)
+
+붙여넣기하면 
+![KakaoTalk_20240516_024003818](https://github.com/park-02/My_home/assets/163229907/bcaf4151-c0f7-43b1-976b-ab9bc5ac1b39)
 
 ## 실행
 
 * ESP32 보드를 컴퓨터에 연결합니다.
 * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
 
+![KakaoTalk_20240516_023716523](https://github.com/park-02/My_home/assets/163229907/37a38d14-67cd-4fdd-a615-85755cc9b79a)
 
 
 ## 결과
+chrome 등브라우저 창에서 열어줍니다. 
+ESP32에서 보내서 Firebase에 저장되는 데이터들이 실시간으로 그래프로 그려지는 것을 관찰할 수 있습니다.
 
-
+# 실습[4-1] 호스팅
 
 
 
