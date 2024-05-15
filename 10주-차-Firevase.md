@@ -5,7 +5,11 @@
 * 실습[3]
 * 실습[4]
 ------------------------
-## 실습[1]
+# 실습[1]
+
+## 실습 내용
+
+Firebase Realtime Database를 사용하여 ESP32와 통신하고, 외부에서 데이터를 제어하여 내장 LED를 켜고 끄는 것을 목표로 하였습니다.
 
 ### Firebase 프로젝트 만들기
 * 1 Firebase 콘솔(https://console.firebase.google.com/) 에 Google 계정을 사용하여 회원가입합니다.
@@ -73,7 +77,6 @@
 
 ![123123](https://github.com/park-02/My_home/assets/163229907/4a9adf46-1535-4dd9-8072-dd241d559774)
 
-
 ## 준비물
 
 * ESP32, ESP32 확장 실드
@@ -82,11 +85,44 @@
 
 ## 소스코드
 
-![123123](https://github.com/park-02/My_home/assets/163229907/21ebb74b-569f-4d50-a61d-526ab7c8aede)
+![123123](https://github.com/park-02/My_home/assets/163229907/5ca68f2c-921e-4efb-8339-4d8c5f02704a)
 
-![123123](https://github.com/park-02/My_home/assets/163229907/b0c0e904-c468-42bf-8df7-440ac9152580)
+![1222222222](https://github.com/park-02/My_home/assets/163229907/3a0d0f69-c42a-48d5-93e7-dff25cd48b15)
 
-![123123](https://github.com/park-02/My_home/assets/163229907/2c1f4174-50f3-480f-9509-bbaa501b1141)
+![3333333333333](https://github.com/park-02/My_home/assets/163229907/7a505788-b61f-48ee-9495-19c70dd2f6c5)
+
+
+
+## 실행
+
+* ESP32 보드를 컴퓨터에 연결합니다.
+* Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
+
+Firebase의 ledState 값에 따라 ESP32의 내장 LED가 켜지거나 꺼지는 동작을 확인할 수 있습니다.   
+ledState 값이 1로 설정되면 내장 LED가 켜지고, ledState 값이 0으로 설정되면 내장 LED가 꺼집니다.   
+ 이를 통해 Firebase와 ESP32 간의 통신이 원활하게 이루어지고, 원격으로 LED를 제어할 수 있습니다.
+
+https://github.com/park-02/My_home/assets/163229907/12a1097b-60e8-42a0-b18f-aff7ff81126a
+
+## 결과
+Firebase Realtime Database와 ESP32를 연결하여 데이터를 읽고 내장 LED를 제어하는 것에 성공했습니다. Firebase 콘솔에서 데이터를 변경하면 ESP32의 LED가 실시간으로 제어되는 것을 확인할 수 있었습니다.
+
+----------------------------------------------
+
+# 실습[2]
+
+## 실습 내용
+
+## 준비물
+
+* ESP32, ESP32 확장 실드
+
+<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
+
+## 회로연결
+
+
+## 소스코드
 
 
 
@@ -97,4 +133,78 @@
 * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
 
 
+
 ## 결과
+
+-------------------------------------
+
+# 실습[3]
+
+## 실습 내용
+
+## 준비물
+
+* ESP32, ESP32 확장 실드
+
+<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
+
+## 회로연결
+
+
+## 소스코드
+
+
+
+
+## 실행
+
+* ESP32 보드를 컴퓨터에 연결합니다.
+* Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
+
+
+
+## 결과
+
+-----------------------------------------
+
+
+# 실습[4]
+
+## 실습 내용
+
+## 준비물
+
+* ESP32, ESP32 확장 실드
+
+<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
+
+## 회로연결
+
+
+## 소스코드
+
+
+
+
+## 실행
+
+* ESP32 보드를 컴퓨터에 연결합니다.
+* Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
+
+
+
+## 결과
+
+
+
+
+
+
+
+
+
+
+
+
+
+
