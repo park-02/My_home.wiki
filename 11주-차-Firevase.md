@@ -115,21 +115,28 @@ Firebase Realtime Database와 ESP32를 연결하여 데이터를 읽고 내장 L
 
 ## 준비물
 
-* ESP32, ESP32 확장 실드
+* ESP32, ESP32 확장 실드, 빛 감지 센서
 
-<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
-<img src="https://github.com/park-02/My_home/assets/163229907/f13e043e-135b-4b50-9222-ccbe89a57adc" img width="300px" height="150px">
+<img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="200px">
+<img src="https://github.com/park-02/My_home/assets/163229907/f13e043e-135b-4b50-9222-ccbe89a57adc" img width="200px" height="150px">
+<img src="https://github.com/park-02/My_home/assets/163229907/7a5e9325-1635-47e8-b5da-4fb233fc5eda" img width="200px" height="150px">
 
+ESP32 실드
 
 
 ## 회로연결
 
 <img src="https://github.com/park-02/My_home/assets/163229907/0fb1b23f-d741-491c-8f36-f746c9e8a1c3" img width="800px" height="650px">
 
-
+ESP32  - Light Sensor         
+          
+S:D34  -   VCC                 
+  V    -    V         
+  G    -    G          
 
 ## 소스코드
 
+![44444444444](https://github.com/park-02/My_home/assets/163229907/2cb0aa30-df7a-40b7-af87-7a456eb104f0)
 
 
 
@@ -138,6 +145,13 @@ Firebase Realtime Database와 ESP32를 연결하여 데이터를 읽고 내장 L
 * ESP32 보드를 컴퓨터에 연결합니다.
 * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
 
+### 시리얼 모니터
+
+https://github.com/park-02/My_home/assets/163229907/870534cd-9271-4a10-b8be-416ae5dfd5b6
+
+### 시리얼 플로터
+
+https://github.com/park-02/My_home/assets/163229907/b5ae1210-824d-4383-96ca-c65ab1078024
 
 
 ## 결과
