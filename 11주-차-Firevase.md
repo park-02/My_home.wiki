@@ -303,7 +303,69 @@ chrome 등 웹 브라우저 창을 열어줍니다.
 ESP32에서 Firebase에 전송된 데이터가 실시간으로 업데이트되는 그래프를 확인할 수 있습니다.
 
 # 실습[4-1] 호스팅
+### Firebase CLI 설치하기
+* Firebase CLI 다운로드
+https://firebase.google.com/docs/cli?hl=ko 링크를 클릭하여 Firebase CLI 다운로드 페이지로 이동합니다:
+다운로드 페이지에서 운영 체제에 맞는 Firebase CLI 바이너리 를 다운로드합니다.
 
+![KakaoTalk_20240520_232026344](https://github.com/park-02/My_home/assets/163229907/372b7c52-7963-4201-9d44-d707ae546ff8)
+
+### Firebase CLI 실행하기
+* firebase-tools-instant-win.exe를 더블 클릭하여 실행 해 줍니다.
+
+![1241234](https://github.com/park-02/My_home/assets/163229907/a6f7c805-20fa-4669-bac7-cf73290793ab)
+
+![KakaoTalk_20240520_232138810](https://github.com/park-02/My_home/assets/163229907/5af40d0d-40fc-4e28-96b5-c787ff3f25f6)
+
+###  Firebase CLI 실행하기
+
+* Firebase CLI를 다운로드하고 설치한 후, 명령 프롬프트에서 firebase login 명령어를 실행하여 브라우저를 통해 Firebase 계정으로 로그인합니다. 로그인 완료 후, 명령 프롬프트에서 Firebase CLI 명령어를 사용하여 프로젝트를 관리할 수 있습니다.
+
+![KakaoTalk_20240520_232138810](https://github.com/park-02/My_home/assets/163229907/10357239-5f1a-4799-8b8d-8375ddc954dc)
+
+### Working Directory 생성 및 이동
+
+* 실행 파일을 프로젝트 폴더로 복사하여 실행하거나 명령어를 사용해 Working Directory를 설정합니다.
+
+![image](https://github.com/park-02/My_home/assets/163229907/298d7047-ec60-4a9d-9cc2-f42b6f952686)
+
+### 프로젝트 리스트 확인
+
+* firebase projects:list 명령어를 실행하여 Firebase 프로젝트 리스트를 확인합니다
+
+![KakaoTalk_20240520_233340391](https://github.com/park-02/My_home/assets/163229907/faf5253e-a289-4509-8c52-2c6d972f97d0)
+
+### Firebase 프로젝트 초기화
+
+* firebase init 명령어를 실행하여 프로젝트 및 hosting 설정을 진행합니다.
+
+![14124124](https://github.com/park-02/My_home/assets/163229907/b074032c-4e02-4c2b-a49e-4d2f8c57233c)
+
+###  Firebase 프로젝트 초기화
+
+* "Use an existing project”를 선택합니다.
+* 화살표 키로 “ESP32-LIGHT-SENSOR”를 선택 후 엔터를 칩니다.
+* 호스팅 설정은 기본값을 사용할 예정이므로 다음 질문에 모두 엔터를 쳐 종료합니다.
+
+![KakaoTalk_20240520_232739281](https://github.com/park-02/My_home/assets/163229907/ca5027ba-5065-4399-a02c-47899d20d624)
+
+###  Firebase 프로젝트에 배포
+
+* 챕터 7.4.2.에서 작성한 index.html을 d:\project\public 폴더로 복사합니다
+
+![KakaoTalk_20240520_233147793](https://github.com/park-02/My_home/assets/163229907/61807aa4-1d8d-44f5-bd9a-8d41f4147cfd)
+
+### Firebase 프로젝트에 배포
+
+firebase deploy 명령어를 사용하여 웹 앱 호스팅을 시작합니다.
+
+![KakaoTalk_20240520_233751807](https://github.com/park-02/My_home/assets/163229907/52c711aa-44cb-4275-aedd-097e13ea333d)
+
+### 실행결과
+
+* CLI 화면에 표시된 Hosting URL을 브라우저에 입력하면, 어디서나 ESP32에서 보내는 빛 센서 값들을 모니터링할 수 있습니다. 이를 통해 웹 브라우저를 통해 실시간으로 빛 센서 데이터를 확인할 수 있습니다.
+
+![KakaoTalk_20240520_233733022](https://github.com/park-02/My_home/assets/163229907/b90c69e3-ac9e-4d84-866b-8e9966f5783d)
 
 
 
