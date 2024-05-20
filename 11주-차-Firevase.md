@@ -5,6 +5,7 @@
 * 실습[2]
 * 실습[3]
 * 실습[4]
+* 후기
 ------------------------
 # Firebase 개요
 ## Firebase란?
@@ -367,7 +368,8 @@ firebase deploy 명령어를 사용하여 웹 앱 호스팅을 시작합니다.
 
 ![KakaoTalk_20240520_233733022](https://github.com/park-02/My_home/assets/163229907/b90c69e3-ac9e-4d84-866b-8e9966f5783d)
 
-
+# 후기
+* 
 
 
 
