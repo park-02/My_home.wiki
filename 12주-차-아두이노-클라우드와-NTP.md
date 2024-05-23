@@ -335,7 +335,8 @@ void loop() {
 
 * ESP32 보드를 컴퓨터에 연결합니다.
 * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
-* OLED에 문자를 Display합니다.
+* 6 FONT 크기로 "Park SH" 이 표시됩니다.
+* 8 FONT 크기로 "202110097" 이 표시됩니다.
 
 ![KakaoTalk_20240523_230012870](https://github.com/park-02/My_home/assets/163229907/ce7e248d-3aff-4a5a-b865-6703b3a08384)
 
