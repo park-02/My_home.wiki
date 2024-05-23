@@ -91,7 +91,7 @@
 
 * LED 상태를 제어하기 위한 led_state 변수 추가합니다.
 
-![123](https://github.com/park-02/My_home/assets/163229907/44a8f707-b931-426e-a2d2-7090c4ae0a38)
+![123123123](https://github.com/park-02/My_home/assets/163229907/d0ae66a7-2810-4c29-a651-11399090a560)
 
 ![image](https://github.com/park-02/My_home/assets/163229907/dc2d4763-13e3-4397-a221-ac4601df47f3)
 
@@ -99,7 +99,8 @@
 
 * 온습도 센서를 모니터링하기 위한 temperature변수 추가합니다.
 
-![123](https://github.com/park-02/My_home/assets/163229907/6c0f092c-c25e-4e8c-aaec-cc8a17d3ed2a)
+![123123123](https://github.com/park-02/My_home/assets/163229907/a81b43a6-19eb-4374-9234-f140b935b269)
+
 
 ![image](https://github.com/park-02/My_home/assets/163229907/52f45c39-d4bf-4727-9de4-59295f322625)
 
