@@ -110,7 +110,7 @@
 
 * “Associated Device” 섹션에서 “Select Device” 버튼을 클릭합니다.
 
-![123](https://github.com/park-02/My_home/assets/163229907/6eff3d47-bd8e-4f67-a5e5-fca93612b94a)
+![123123123](https://github.com/park-02/My_home/assets/163229907/4aac3854-c1e2-4a77-bd33-5da145b8eab8)
 
 -----------------------------
 
@@ -141,8 +141,7 @@ Device의 이름을 정하고 다음으로 진행합니다.
 
 * Network” 섹션에서 “Configure”버튼을 클릭합니다.
 
-
-![123](https://github.com/park-02/My_home/assets/163229907/9d550952-c96e-4fb3-8849-76dd54d61304)
+![123123123](https://github.com/park-02/My_home/assets/163229907/9130e59c-85dd-496e-8791-c7e225ec6a45)
 
 -----------------------------
 
