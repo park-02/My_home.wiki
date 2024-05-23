@@ -169,6 +169,63 @@ USB포트를 통해 스케치를 업로드하려면 Creat Agent가 필요합니�
 
 ![KakaoTalk_20240522_174036282](https://github.com/park-02/My_home/assets/163229907/071d1174-1727-4e2f-91dc-87ea6653a145)
 
+## 소스코드
+
+<pre>#include "thingProperties.h"
+#include "DHT.h"
+
+int led_pin = 23;
+int dh11_pin = 13;
+
+DHT dht(dh11_pin, DHT11);
+
+void setup() {
+  pinMode(led_pin, OUTPUT);
+  dht.begin();
+  // Initialize serial and wait for port to open:
+  Serial.begin(9600);
+  // This delay gives the chance to wait for a Serial Monitor without blocking if none is found
+  delay(1500);
+
+  // Defined in thingProperties.h
+  initProperties();
+
+  // Connect to Arduino IoT Cloud
+  ArduinoCloud.begin(ArduinoIoTPreferredConnection);
+
+  setDebugMessageLevel(2);
+  ArduinoCloud.printDebugInfo();
+}
+
+void loop() {
+  ArduinoCloud.update();
+  
+  temperature = dht.readTemperature();
+
+  if (isnan(temperature)) {
+    Serial.println(F("Failed to read from DHT sensor!"));
+    return;
+  }
+  
+  Serial.print(F("Temperature: "));
+  Serial.println(temperature);
+  
+  delay(1000);
+}
+
+
+void onLedStateChange()  {
+  // Add your code here to act upon LedState change
+  Serial.print("LED state is changed : ");
+  Serial.println(led_state);
+  if (led_state) {
+    digitalWrite(led_pin, HIGH);
+  }
+  else {
+    digitalWrite(led_pin, LOW);
+  }
+}</pre>
+
 -------------------------------
 
 ## 대시 보드 설정
