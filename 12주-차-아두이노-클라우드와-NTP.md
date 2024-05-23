@@ -77,7 +77,7 @@
 
 -----------------------------
 
-* Things tab에서 “CREATE THING” 버튼을 클릭합니다.
+* Things 탭에서 “CREATE THING” 버튼을 클릭합니다.
 
 ![123](https://github.com/park-02/My_home/assets/163229907/d19d21e2-7bf4-4c60-8039-68abd95d5a1c)
 
@@ -114,7 +114,7 @@
 
 -----------------------------
 
-* “SET UP NEW DEVICE”를 선택한 뒤, “Set up a 3rd Party device”를 클릭합니다
+* “SET UP NEW DEVICE”를 선택한 뒤, “Third party device”를 클릭합니다
 
 ![123](https://github.com/park-02/My_home/assets/163229907/b2d69c40-9f43-4960-9d70-2c4fc819864e)
 
