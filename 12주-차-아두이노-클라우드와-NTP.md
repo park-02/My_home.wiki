@@ -319,13 +319,13 @@ void loop() {
   display.setTextSize(1);
   display.setTextColor(WHITE);
   display.setCursor(0, 0);
-  display.println("Hello, World!");
+  display.println("Park SH");
 
   // 크기 8의 폰트로 텍스트 표시
   display.setTextSize(2);
   display.setTextColor(WHITE);
   display.setCursor(0, 15);
-  display.println("Hello, World");
+  display.println("202110097");
 
   display.display();
   delay(2000);
@@ -337,7 +337,7 @@ void loop() {
 * Arduino IDE에 소스코드를 컴파일하고 업로드합니다.
 * OLED에 문자를 Display합니다.
 
-![KakaoTalk_20240522_192453850_01](https://github.com/park-02/My_home/assets/163229907/f69df6b1-f741-47d1-8006-695844bc44a3)
+![KakaoTalk_20240523_230012870](https://github.com/park-02/My_home/assets/163229907/ce7e248d-3aff-4a5a-b865-6703b3a08384)
 
 
 # 실습[3]
