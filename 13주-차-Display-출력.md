@@ -51,34 +51,6 @@
 
 ![124142](https://github.com/park-02/My_home/assets/163229907/388df611-a6ad-486b-88b3-0e9725fd7d50)
 
-## OLED 디스플레이에 아이콘 표시
-* 미세먼지 데이터의 등급은 "좋음", "보통", "나쁨", "매우 나쁨"의 4가지로 나뉩니다. 이 등급을 이미지로 변환하여 OLED에 표시해 보겠습니다.
-
-### 이미지 준비하기
-* OLED 디스플레이의 크기가 128×32이므로, 아이콘은 32×32 크기로 준비합니다. 각 아이콘을 별도의 파일로 저장해 둡니다.
-
-![image](https://github.com/park-02/My_home/assets/163229907/7275ec0e-a079-4d11-914b-62deef707df2)
-
-
-### 아래 사이트에서 변환합니다.
-* https://javl.github.io/image2cpp
-
-![124142](https://github.com/park-02/My_home/assets/163229907/1e0f8981-1ef3-4462-84e3-efcf0b8f1591)
-
-
-### images.h 파일 만들기
-* 아두이노 IDE 스케치 에디터 창에서 새 탭을 선택하고, 파일 이름을 "images.h"로 지정합니다.
-
-![124142](https://github.com/park-02/My_home/assets/163229907/05ee80f2-0cf3-4188-a80a-0fed5c76f661)
-
-![image](https://github.com/park-02/My_home/assets/163229907/649db498-1cf4-4c73-a1a8-7b778b1a13a5)
-
-* 그림 변환 사이트에서 복사해 둔 그림 코드를 복사해 주고 배열 이름을 “VeryGood”으로 변경해 줍니다.
-
-![image](https://github.com/park-02/My_home/assets/163229907/d387aaf6-c703-42b7-ae21-4b59f9090e2a)
-
-
-
 
 # 실습[1]
 
