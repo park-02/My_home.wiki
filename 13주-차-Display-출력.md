@@ -187,6 +187,10 @@ const unsigned char VeryBad [] PROGMEM = {
 };</pre>
 
 # 실행및 결과
+* ESP32 보드를 컴퓨터에 연결합니다.
+* Arduino IDE를 열고 해당 소스 코드를 컴파일하고 업로드합니다.
+* "좋음","보통","나쁨","매우 나쁨" 등급 표시되는 이미지가 나타납니다.
+
 
 ![KakaoTalk_20240529_145424785](https://github.com/park-02/My_home/assets/163229907/e6baef06-7f1a-4da9-aed9-34088ad61cfe)
 
@@ -461,6 +465,9 @@ const unsigned char VeryBad [] PROGMEM = {
 
 
 # 실행 및 결과
-
+* ESP32 보드를 컴퓨터에 연결합니다.
+* Arduino IDE를 열고 해당 소스 코드를 컴파일하고 업로드합니다.
+* 코드가 실행되면 ESP32는 WiFi를 통해 공공데이터 포털에 요청을 보내 미세먼지 정보를 가져옵니다.
+* 가져온 미세먼지 등급에 따라 OLED에 해당하는 아이콘이 표시됩니다. 예를 들어, "좋음" 등급은 푸른색의 표시로 나타내고, "매우 나쁨" 등급은 빨간색의 표시로 나타냅니다.
 ![KakaoTalk_20240529_151014914](https://github.com/park-02/My_home/assets/163229907/88e0ca78-b714-48b0-947a-490d89f7ca5e)
 
