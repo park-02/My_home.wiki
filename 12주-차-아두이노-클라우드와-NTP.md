@@ -131,7 +131,7 @@ Device의 이름을 정하고 다음으로 진행합니다.
 
 -----------------------------
 
-* “Device ID”와 “Security Key”를 받게 됩니다. “Security Key”는 이 화면에서만 조회할 수 있으므로 반드시 메모해 두세요.
+* “Device ID”와 “Security Key”를 받게 됩니다. “Security Key”는 이 화면에서만 조회할 수 있으므로 반드시 메모해야 합니다.
 
 ![123](https://github.com/park-02/My_home/assets/163229907/d05e8616-284c-4867-ad01-719a9d3548e8)
 
@@ -145,14 +145,14 @@ Device의 이름을 정하고 다음으로 진행합니다.
 
 -----------------------------
 
-* 네트워크 이름, 네트워크 암호 및 “Security Key”를 입력합니다. 완료되면 “저장”을 클릭하십시오.
+* 네트워크 이름, 네트워크 암호 및 “Security Key”를 입력합니다. 완료되면 “저장”을 클릭합니다.
 
 ![123](https://github.com/park-02/My_home/assets/163229907/62470b5c-0dd9-42ad-a3c0-41a3bec937aa)
 
 -----------------------------
 
 ## 보드 프로그래밍
-* “Sketch” 탭에서는 자동으로 생성된 스케치 파일을 볼 수 있습니다
+* “Sketch” 탭에서는 자동으로 생성된 스케치 파일을 볼 수 있습니다.
 
 ![image](https://github.com/park-02/My_home/assets/163229907/b8bb2d4a-ca49-498e-853b-a32113edd971)
 
@@ -161,7 +161,7 @@ Device의 이름을 정하고 다음으로 진행합니다.
 ## 주의 사항
 USB 포트를 통해 스케치를 업로드하려면 Creat Agent가 필요합니다.       
 스케치 탭에 진입했을 때 아래 메시지 창이 뜬다면 Create Agent가 설치되어 있지 않은 것입니다.     
-"LEARN MORE”를 눌러 다운로드해줍니다.     
+"LEARN MORE”를 눌러 다운로드합니다.     
    
 ![123123](https://github.com/park-02/My_home/assets/163229907/beec9ce0-c9be-4740-9254-a0ce42a70956)
 
