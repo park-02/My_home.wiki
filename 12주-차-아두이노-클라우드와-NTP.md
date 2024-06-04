@@ -171,7 +171,8 @@ USB 포트를 통해 스케치를 업로드하려면 Creat Agent가 필요합니
 
 ## 소스코드
 
-<pre>#include "thingProperties.h"
+```ruby
+#include "thingProperties.h"
 #include "DHT.h"
 
 int led_pin = 23;
@@ -224,7 +225,8 @@ void onLedStateChange()  {
   else {
     digitalWrite(led_pin, LOW);
   }
-}</pre>
+}
+```
 
 -------------------------------
 
@@ -290,7 +292,8 @@ void onLedStateChange()  {
 ![image](https://github.com/park-02/My_home/assets/163229907/e1d90544-fa18-4a13-8e78-7b428686f93a)
 
 ## 소스코드
-<pre>#include <Adafruit_GFX.h>
+```ruby
+#include <Adafruit_GFX.h>
 #include <Adafruit_SSD1306.h>
 
 #define SCREEN_WIDTH 128
@@ -329,7 +332,8 @@ void loop() {
 
   display.display();
   delay(2000);
-}</pre>
+}
+```
 
 ## 동작 원리 
 
@@ -362,7 +366,8 @@ void loop() {
 
 ## 소스코드
 
-<pre>#include <WiFi.h>  // WiFi 통신을 위한 라이브러리
+```ruby
+#include <WiFi.h>  // WiFi 통신을 위한 라이브러리
 #include <time.h>  // 시간과 관련된 함수를 위한 라이브러리
 
 #include <Adafruit_GFX.h>      // 디스플레이를 위한 그래픽 라이브러리
@@ -472,7 +477,8 @@ void loop() {
   display.display();
 
   delay(1000);
-}</pre>
+}
+```
 
 ## 동작 원리 와 코드 설명
 
