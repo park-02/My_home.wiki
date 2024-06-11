@@ -1,4 +1,4 @@
-[1주 차](https://github.com/park-02/My_home/wiki/1%EC%A3%BC-%EC%B0%A8-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4%EC%99%80-IoT(%EC%82%AC%EB%AC%BC%EC%9D%B8%ED%84%B0%EB%84%B7)%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%ED%8A%B9%EC%A7%95,스마트 디바이스와 IoT(사물인터넷)의 개념과 특징)       
+[1주 차](https://github.com/park-02/My_home/wiki/1%EC%A3%BC-%EC%B0%A8-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4%EC%99%80-IoT(%EC%82%AC%EB%AC%BC%EC%9D%B8%ED%84%B0%EB%84%B7)%EC%9D%98-%EA%B0%9C%EB%85%90%EA%B3%BC-%ED%8A%B9%EC%A7%95)       
 [2주 차](https://github.com/park-02/My_home/wiki/2%EC%A3%BC-%EC%B0%A8-Arduino-IDE-2.0-%EC%84%A4%EC%B9%98,-ESP32%EC%97%B0%EA%B2%B0,-%EB%82%B4%EC%9E%A5-LED-%EC%A0%90%EB%A9%B8-%EC%8B%A4%EC%8A%B5)           
 [3주 차](https://github.com/park-02/My_home/wiki/3%EC%A3%BC-%EC%B0%A8-ESP32%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-LED-%EC%A0%9C%EC%96%B4)         
 [4주 차](https://github.com/park-02/My_home/wiki/4%EC%A3%BC-%EC%B0%A8-BLE%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-Bluetooth-%ED%86%B5%EC%8B%A0-%EB%B0%8F-RGB-LED-%EC%A0%9C%EC%96%B4)    
