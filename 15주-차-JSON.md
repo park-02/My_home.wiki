@@ -74,15 +74,15 @@ ArduinoJson 라이브러리는 Arduino에서 JSON 데이터를 처리하는 데 
 
 ## JSON 디코딩
 
-* 버퍼 사이즈 계산 Step1 : https://arduinojson.org/v6/assistant/#/ 이동하여 Processor와 Mode, Input type 설정    
+* 버퍼 사이즈 계산 Step1 : https://arduinojson.org/v6/assistant/#/ 이동하여 Processor와 Mode, Input type 설정합니다.  
 
 ![123123](https://github.com/park-02/My_home/assets/163229907/7cd3aeeb-b45d-44f6-8457-5ab4be4b2c92)
 
-* 버퍼 사이즈 계산 Step2: 샘플 Json 데이터 입력 
+* 버퍼 사이즈 계산 Step2: 샘플 Json 데이터 입력합니다. 
 
 ![123123](https://github.com/park-02/My_home/assets/163229907/be7d3419-d62a-436e-92ee-c042eb6b221b)
 
-* 버퍼 사이즈 계산 Step3: 권장 버퍼 크기 확인
+* 버퍼 사이즈 계산 Step3: 권장 버퍼 크기 확인합니다.
 
 ![123123](https://github.com/park-02/My_home/assets/163229907/43378bf1-e12e-4edc-938b-2f04c9025237)
 
