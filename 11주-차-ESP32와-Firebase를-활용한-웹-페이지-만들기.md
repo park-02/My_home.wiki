@@ -302,9 +302,22 @@ Light Sensor G -> ESP32 G
 <img src="https://github.com/park-02/My_home/assets/163229907/0fb1b23f-d741-491c-8f36-f746c9e8a1c3" img width="800px" height="650px">
 
 ## 소스코드
+```ruby
+int sensorPin = 34;
+int value = 0;
 
-![44444444444](https://github.com/park-02/My_home/assets/163229907/2cb0aa30-df7a-40b7-af87-7a456eb104f0)
+void setup() {
+  Serial.begin(115200);
+}
 
+void loop() {
+  value = analogRead(sensorPin);
+
+  Serial.println(value);
+
+  delay(500);
+}
+```
 ## 실행
 
 * ESP32 보드를 컴퓨터에 연결합니다.
