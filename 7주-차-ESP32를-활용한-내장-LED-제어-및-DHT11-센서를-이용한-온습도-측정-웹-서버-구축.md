@@ -102,11 +102,125 @@ IPv4의 주소 자원 부족과 인터넷 보안의 강화를 위해 개발된 �
 
 ### 소스코드
 
-![5-11](https://github.com/park-02/My_home/assets/163229907/c94a514e-e16e-42ef-bb9c-b0868f535bc4)
+```ruby
+// Import required libraries
+#include <WiFi.h>
+#include <AsyncTCP.h>
+#include <ESPAsyncWebSrv.h>
 
-![5-12](https://github.com/park-02/My_home/assets/163229907/0276178a-ef46-48e9-967a-d1e655d998b3)
+const char* ssid = "U+NetC8B4";
+const char* password = "1157004727";
 
-![5-13](https://github.com/park-02/My_home/assets/163229907/10a9ff01-23a1-4dbe-b5b1-4d34ca6538e2)
+// 현재 출력 상태를 저장하는 보조 변수
+String output2State = "off";
+
+// GPIO 핀에 출력 변수 할당
+const int output2 = 2;
+
+// Create AsyncWebServer object on port 80
+AsyncWebServer server(80);
+
+const char index_html[] PROGMEM = R"rawliteral(
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <style>
+    html { font-family: Helvetica; display: inline-block; 
+            margin: 0px auto; text-align: center; }
+    .button { background-color: #4CAF50; border: none; 
+              color: white; padding: 16px 40px; text-decoration: none; 
+              font-size: 30px; margin: 2px; cursor: pointer; }
+    .button2 { background-color: #555555; }
+  </style>
+</head>
+<body>
+  <h1>ESP32 웹 서버</h1>
+  <p>GPIO 2 - 상태 %STATE%</p>
+  %BUTTON%
+</body>
+</html>
+)rawliteral";
+
+// Replaces placeholder with button section in your web page
+String processor(const String& var){
+  //Serial.println(var);
+  if(var == "STATE")
+  {
+    return output2State;
+  }
+  if(var == "BUTTON"){
+    String buttons = "";
+    
+    if (output2State == "off")
+    {
+      buttons += "<p><a href=\"/2/on\"> \
+                  <button class=\"button\">ON</button></a></p>";
+    }
+    else
+    {
+      buttons += "<p><a href=\"/2/off\"> \
+                  <button class=\"button button2\">OFF</button></a></p>";
+    }
+    return buttons;
+  }
+  return String();
+}
+
+void setup(){
+  // Serial port for debugging purposes
+  Serial.begin(115200);
+  delay(3000);
+
+  // 출력 변수를 출력으로 초기화
+  pinMode(output2, OUTPUT);
+  // 출력을 LOW로 설정
+  digitalWrite(output2, LOW);
+  
+  // SSID와 비밀번호로 Wi-Fi 네트워크에 연결
+  Serial.print("연결 중: ");
+  Serial.println(ssid);
+  WiFi.begin(ssid, password);
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+  // 로컬 IP 주소 출력 및 웹 서버 시작
+  Serial.println("");
+  Serial.println("Wi-Fi 연결됨.");
+  Serial.println("IP 주소: ");
+  Serial.println(WiFi.localIP());
+  
+  // Route for root / web page
+  server.on("/", HTTP_GET, [](AsyncWebServerRequest *request){
+    request->send_P(200, "text/html", index_html, processor);
+  });
+
+  // Send a GET request to <ESP_IP>/2/on 
+  server.on("/2/on", HTTP_GET, [] (AsyncWebServerRequest *request) {
+    Serial.println("GPIO 2 ON");
+    output2State = "on";
+    digitalWrite(output2, HIGH);
+    request->send_P(200, "text/html", index_html, processor);
+  });
+
+  // Send a GET request to <ESP_IP>/2/off
+  server.on("/2/off", HTTP_GET, [] (AsyncWebServerRequest *request) {
+    Serial.println("GPIO 2 OFF");
+    output2State = "off";
+    digitalWrite(output2, LOW);
+    request->send_P(200, "text/html", index_html, processor);
+  });
+  
+  // Start server
+  server.begin();
+}
+
+void loop() {
+}
+```
 
 ## 소스코드 이해
 
