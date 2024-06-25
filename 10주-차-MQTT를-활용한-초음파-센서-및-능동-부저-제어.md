@@ -199,9 +199,42 @@ ESP32와 초음파 센서를 다음과 같이 연결합니다
 <img src="https://github.com/park-02/My_home/assets/163229907/44b2ec74-2a95-4f4a-93ab-cce5041da4ef" img width="700px" height="700px">
 
 ### 소스코드
+```ruby
+const int trigPin = 12;  // 초음파 센서의 트리거 핀
+const int echoPin = 14;  // 초음파 센서의 에코 핀
 
-<img src="https://github.com/park-02/My_home/assets/163229907/f780b631-e7fd-4681-bde7-9ede0f4d4a6b" img width="700px" height="700px">
+long duration;          // 음파의 왕복 시간(마이크로초)
+float distanceCm;       // 거리(cm)
+float distanceInch;     // 거리(인치)
 
+void setup() {
+  Serial.begin(115200); // 시리얼 통신 시작 (통신 속도: 115200bps)
+  pinMode(trigPin, OUTPUT);  // 트리거 핀을 출력으로 설정
+  pinMode(echoPin, INPUT);   // 에코 핀을 입력으로 설정
+}
+
+void loop() {
+  digitalWrite(trigPin, LOW);           // 트리거 핀 LOW로 초기화
+  delayMicroseconds(2);                 // 2 마이크로초 대기
+  digitalWrite(trigPin, HIGH);          // 트리거 핀 HIGH로 설정하여 초음파 송신
+  delayMicroseconds(10);                // 10 마이크로초 동안 
+  digitalWrite(trigPin, LOW);           // 초음파 송신 종료
+  
+  duration = pulseIn(echoPin, HIGH);     // 에코 핀에서 초음파의 왕복 시간 측정
+  
+  distanceCm = duration * 0.034/2; // 거리 계산
+  
+  distanceInch = distanceCm * 0.393701; // 인치로 변환
+  
+  Serial.print("Distance: ");
+  Serial.print(distanceCm);              // 거리 (cm)
+  Serial.print("(cm)  ");
+  Serial.print(distanceInch);            // 거리 (인치)
+  Serial.println("(inch)");
+  
+  delay(1000);                           // 1초 대기
+}
+```
 * digitalWrite(trigPin, LOW); : 트리거 핀을 LOW로 초기화합니다.   
 * delayMicroseconds(2); : 2 마이크로 초 대기합니다.  
 * digitalWrite(trigPin, HIGH); : 트리거 핀을 HIGH로 설정하여 초음파를 송신합니다.
@@ -248,13 +281,112 @@ ESP32와 초음파 센서를 다음과 같이 연결합니다
 <img src="https://github.com/park-02/My_home/assets/163229907/44b2ec74-2a95-4f4a-93ab-cce5041da4ef" img width="700px" height="700px">
 
 ### 소스코드
+```ruby
+#include <WiFi.h>          //Wi-Fi 연결 관련 라이브러리
+#include <PubSubClient.h>  //MQTT 프로토콜을 사용하기 위한 라이브러리
 
-![1111111](https://github.com/park-02/My_home/assets/163229907/94de1c06-a18e-45b3-8b11-6d3b44c6e76a)
+const char* ssid = "..";          // 사용하는 WiFi 네트워크 이름 (SSID)
+const char* password = "123456799";  // 사용하는 WiFi 네트워크 비밀번호
 
-![2222222222222](https://github.com/park-02/My_home/assets/163229907/0fa06e5b-94bf-4a64-8da7-1e9ffccc653e)
+const int trigPin = 12;  // 초음파 센서의 트리거 핀
+const int echoPin = 14;  // 초음파 센서의 에코 핀
 
-![3333333333333](https://github.com/park-02/My_home/assets/163229907/025b4793-d654-4570-82eb-86e032e6bc37)
+const char* mqtt_server = "test.mosquitto.org";
+const int mqttPort = 1883;
 
+WiFiClient espClient;
+PubSubClient client(espClient);
+
+long lastMsgTime = 0;
+
+void setup() {
+  Serial.begin(115200);
+  setup_wifi();
+  client.setServer(mqtt_server, mqttPort);
+
+  pinMode(echoPin, INPUT);  // 에코 핀을 입력으로 설정
+  // 트리거 핀 초기화
+  pinMode(trigPin, OUTPUT);
+  digitalWrite(trigPin, LOW);
+  delayMicroseconds(2);
+}
+
+void setup_wifi() {
+  delay(10);
+  // Wi-Fi 네트워크에 연결 시작
+  Serial.println();
+  Serial.print("연결 중인 Wi-Fi: ");
+  Serial.println(ssid);
+
+  WiFi.begin(ssid, password);
+
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+
+  Serial.println("");
+  Serial.println("Wi-Fi 연결됨");
+  Serial.println("IP 주소: ");
+  Serial.println(WiFi.localIP());
+}
+
+void reconnect() {
+  // 연결이 될 때까지 반복
+  while (!client.connected()) {
+    Serial.print("MQTT 연결 시도 중...");
+    // 랜덤 클라이언트 ID 생성
+    String clientId = "ESP32Client-";
+    clientId += String(random(0xffff), HEX);
+    Serial.print("클라이언트 ID: ");
+    Serial.println(clientId);
+    // 연결 시도
+    if (client.connect(clientId.c_str())) {
+      Serial.println("연결됨");
+    } else {
+      Serial.print("실패, rc=");
+      Serial.print(client.state());
+      Serial.println(" 5초 후 다시 시도");
+      // 5초 대기 후 다시 시도
+      delay(5000);
+    }
+  }
+}
+
+void loop() {
+  if (!client.connected()) {
+    reconnect();
+  }
+  // 클라이언트가 메시지를 처리하고 서버와 연결 유지
+  client.loop();
+
+  long now = millis();
+  if (now - lastMsgTime > 1000) {  //1초 간격
+    lastMsgTime = now;
+    // 초음파 센서 값을 읽어옵니다.
+    float sensorValue = readUltrasonicSensor();
+    char sensorString[8];
+    dtostrf(sensorValue, 1, 2, sensorString);
+    client.publish("user/esp32/ultra", sensorString);
+  }
+}
+
+float readUltrasonicSensor() {
+  // 트리거 핀을 10 마이크로초 동안 HIGH로 설정하여 초음파를 발사합니다.
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(trigPin, LOW);
+
+  // 에코 핀에서 펄스의 지속 시간을 측정합니다.
+  pinMode(echoPin, INPUT);
+  float duration = pulseIn(echoPin, HIGH);
+
+  // 소리의 속도를 기준으로 거리를 계산합니다.(343m/s로 가정)
+  float distance = duration * 0.0343 / 2.0;
+
+  return distance;
+}
+```
 ## 소스코드 보충 설명
 ### 1.
 * WiFiClient espClient : ESP32에서 Wi-Fi 통신을 수행하기 위해 사용되는 WiFiClient 객체를 생성합니다. 이 객체는 Wi-Fi 연결을 관리하고 TCP/IP 통신을 처리합니다.    
