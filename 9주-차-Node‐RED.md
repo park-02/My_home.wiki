@@ -25,3 +25,18 @@ Node-RED는 시각적 프로그래밍 도구로, IoT(Internet of Things) 애플�
 * IoT 플랫폼 구축: 다양한 IoT 장치들 간의 데이터 통신 및 관리 시스템을 구현할 수 있습니다.
 * 데이터 플로우 관리: 데이터베이스와의 상호작용, 외부 API 호출 등을 통합하여 데이터 처리 흐름을 자동화할 수 있습니다.
 
+## 실습[1]
+이번 실습은 Node-RED 설치 및 실행입니다.
+
+1. https://nodejs.org/en 에서 Node.js 를 다운 받고 설치해야 합니다.   
+
+![image](https://github.com/park-02/My_home/assets/163229907/7fd428a1-d677-4acd-a9a8-1fbee1e8518a)   
+   
+2. 프롬포트 창에 다음과 같이 입력하여 Node-RED를 설치합니.
+'''
+node -v // node.js 버전 확인
+npm install -g --unsafe-perm node-red // node-red 설치
+npm install node-red-dashboard // 대쉬보드 설치
+node-red // node-red 실행
+'''
+
