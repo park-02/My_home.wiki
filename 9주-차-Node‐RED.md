@@ -57,8 +57,6 @@ node-red // node-red 실행
 
 ![image](https://github.com/park-02/My_home/assets/163229907/e0611125-6bd6-4303-89ef-2b059785d218)
 
-# 후
-
 
 
 
