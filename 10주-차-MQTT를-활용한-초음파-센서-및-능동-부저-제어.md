@@ -268,6 +268,7 @@ ESP32, ESP32 확장 실드, 초음파 센서
 <img src="https://github.com/park-02/My_home/assets/163229907/5f1c7cde-311f-4dee-87d2-738a872fbc41" img width="200px" height="100px">
 <img src="https://github.com/park-02/My_home/assets/163229907/7a5e9325-1635-47e8-b5da-4fb233fc5eda" img width="150px" height="100px">
 
+* 초음파 센서는 음파 파동을 사용하여 거리를 측정해주는 센서입니다.
 
 ### 회로 연결
 
