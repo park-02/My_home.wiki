@@ -10,9 +10,23 @@ JSON (JavaScript Object Notation)은 데이터를 저장하고 교환하는 데 
 
 ## JSON 인코딩
 JSON 인코딩은 데이터를 JSON 형식으로 변환하는 과정입니다. 주로 객체나 배열을 JSON 문자열로 변환하여 데이터를 전송하거나 저장할 때 사용됩니다. 대부분의 프로그래밍 언어에서는 JSON 인코딩을 지원하며, 각 언어에 따라 방식이 조금씩 다를 수 있습니다.
+```ruby
+import json
 
+# Python 객체 정의
+person = {
+    "name": "John",
+    "age": 30,
+    "city": "New York"
+}
 
+# JSON 인코딩
+json_string = json.dumps(person)
 
+print(json_string)
+```
+위 예제에서는 Python의 json.dumps() 함수를 사용하여 person 객체를 JSON 문자열로 변환하고 출력합니다. 결과는 다음과 같습니다:
+```ruby{"name": "John", "age": 30, "city": "New York"}```
 
 
 
