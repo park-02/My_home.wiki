@@ -154,7 +154,7 @@ if (error) {...}: 역 직렬화에 실패한 경우, 에러 메시지를 시리�
 const char* refresh_token = doc["refresh_token"];: JSON 문서에서 refresh_token 값을 추출합니다.
 long expires_in = doc["expires_in"];: JSON 문서에서 expires_in 값을 추출합니다.
 
-## JSON 디코딩
+## JSON 인코딩
 
 *  https://arduinojson.org/v6/assistant/#/ 에서 필요한 버퍼 크기를 계산합니다.
 
