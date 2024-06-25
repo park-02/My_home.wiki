@@ -487,13 +487,14 @@ https://github.com/park-02/My_home/assets/163229907/0f2504b2-a75f-4dbf-a1c0-df56
 
 ### 준비물 
 
-ESP32, ESP32 확장 실드, 능동부저
+ESP32, ESP32 확장 실드, 능동 부저
 
 
 <img src="https://github.com/park-02/My_home/assets/163229907/bd28c4e3-1b89-4b0d-985d-176ae33d4fe7" img width="300px" height="150px">
 <img src="https://github.com/park-02/My_home/assets/163229907/15d50b50-294e-411e-9fa7-d3d8c89b3a71" img width="100px" height="200px">
 <img src="https://github.com/park-02/My_home/assets/163229907/7a5e9325-1635-47e8-b5da-4fb233fc5eda" img width="150px" height="100px">
 
+* 능동 부저는 전기 신호를 가지고 소리를 내는 부저입니다.
 
 ### 회로 연결
 
