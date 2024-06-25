@@ -33,10 +33,32 @@ Node-RED는 시각적 프로그래밍 도구로, IoT(Internet of Things) 애플�
 ![image](https://github.com/park-02/My_home/assets/163229907/7fd428a1-d677-4acd-a9a8-1fbee1e8518a)   
    
 2. 프롬포트 창에 다음과 같이 입력하여 Node-RED를 설치합니.
-'''
+```
 node -v // node.js 버전 확인
 npm install -g --unsafe-perm node-red // node-red 설치
 npm install node-red-dashboard // 대쉬보드 설치
 node-red // node-red 실행
-'''
+```
+![image](https://github.com/park-02/My_home/assets/163229907/5565d571-ace0-40ee-95fd-9a3077a77a7b)
+
+"Started flows"가 나타나면 성공입니다.
+
+3. 브라우저 주소창에 "http://localhost:1880/"를 입력해서 들어갑니다.
+
+![image](https://github.com/park-02/My_home/assets/163229907/fdfd97eb-debf-4250-afdd-85345731b509)
+
+### 노드 실행 환경에서 대시보드 설치방법
+* 팔렛트 관리 -> 설치 가능한 노드 -> "dashboard" 검색
+
+
+![image](https://github.com/park-02/My_home/assets/163229907/0ba2aad7-b7be-4a18-b9a2-dca49a3bdef4)
+
+![image](https://github.com/park-02/My_home/assets/163229907/352cdb14-e973-4953-a227-3d37dbfac858)
+
+![image](https://github.com/park-02/My_home/assets/163229907/e0611125-6bd6-4303-89ef-2b059785d218)
+
+# 후
+
+
+
 
