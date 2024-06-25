@@ -26,8 +26,8 @@ json_string = json.dumps(person)
 print(json_string)
 ```
 위 예제에서는 Python의 json.dumps() 함수를 사용하여 person 객체를 JSON 문자열로 변환하고 출력합니다. 결과는 다음과 같습니다:
-```
-ruby{"name": "John", "age": 30, "city": "New York"}
+```ruby
+{"name": "John", "age": 30, "city": "New York"}
 ```
 
 
