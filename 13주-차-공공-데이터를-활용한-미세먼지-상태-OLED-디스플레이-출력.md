@@ -487,8 +487,10 @@ const unsigned char VeryBad [] PROGMEM = {
 	0x03, 0xff, 0xff, 0xc0, 0x01, 0xff, 0xff, 0x80, 0x00, 0x7f, 0xfe, 0x00, 0x00, 0x0f, 0xf0, 0x00
 };
 ```
-
-
+### 동작 원리 및 코드 설명
+```
+이 코드는 ESP32와 SSD1306 OLED 디스플레이를 사용하여 미세먼지 데이터를 수집하고 표시하는 예제입니다. WiFi를 통해 데이터를 가져와 OLED에 날짜, 시간, 미세먼지 농도 등을 표시합니다. IntervalReq 변수를 이용하여 30분마다 데이터를 요청하며, displayString() 함수는 데이터를 OLED에 표시하고, displayIcon() 함수는 미세먼지 등급에 따라 아이콘을 표시합니다. urlencode() 함수는 URL을 인코딩하는데 사용됩니다.
+```
 # 실행 및 결과
 * ESP32 보드를 컴퓨터에 연결합니다.
 * Arduino IDE를 열고 해당 소스 코드를 컴파일하고 업로드합니다.
