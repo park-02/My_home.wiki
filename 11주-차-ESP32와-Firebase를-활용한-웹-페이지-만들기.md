@@ -392,6 +392,14 @@ Light Sensor G -> ESP32 G
 
 ![33333333333](https://github.com/park-02/My_home/assets/163229907/d9d2c50f-c24f-4c0a-a619-4508ee378cda)
 
+### 동작 원리
+```
+WiFi와 Firebase 설정을 먼저 진행합니다. WiFi의 SSID와 비밀번호, 그리고 Firebase 호스트와 인증 정보를 정의합니다.
+getTime() 함수는 현재 epoch 시간을 가져오는 역할을 합니다. NTP 서버를 사용하여 현재 시간을 동기화합니다.
+Firebase API 키와 RTDB URL을 설정하고, Firebase 회원 가입을 시도합니다.
+Firebase가 준비되고 회원 가입이 성공하면, 1분마다 센서 데이터를 전송하는 작업을 시작합니다.
+센서 데이터를 읽어 JSON 형식으로 변환한 후, Firebase Realtime Database에 전송합니다.
+```
 ## 실행
 
 * ESP32 보드를 컴퓨터에 연결합니다.
