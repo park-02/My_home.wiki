@@ -155,6 +155,11 @@ void setup() {
 void loop() {
 }
 ```
+### 동작 원리 및 코드설명
+```
+이 코드는 Arduino와 SSD1306 OLED 디스플레이를 초기화하고, 다양한 이미지를 표시하는 예제입니다. setup() 함수에서는 디스플레이를 초기화하고 초기 스플래시 화면을 표시하며, loop() 함수는 비어 있어 디스플레이된 이미지를 유지합니다. OLED 디스플레이의 픽셀 단위 너비와 높이, 그리고 이미지 파일의 포함은 헤더 파일에서 설정됩니다.
+```
+
 ### images.h
 ```ruby
 const unsigned char VeryGood [] PROGMEM = {
