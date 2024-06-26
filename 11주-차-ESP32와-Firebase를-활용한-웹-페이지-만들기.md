@@ -241,6 +241,18 @@ void loop() {
 }
 
 ```
+
+### 동작 원리
+```
+이 코드는 Wi-Fi 및 Firebase 관련 라이브러리를 포함합니다.
+Firebase 호스트 URL, API 키, Wi-Fi SSID, Wi-Fi 비밀번호를 설정합니다. 내장 LED는 2번 핀에 연결됩니다.
+Firebase 인증을 수행하고 실시간 데이터베이스(RTDB) URL을 설정합니다. 회원 가입이 성공하면 signupOK 변수를 true로 설정합니다.
+토큰 생성 작업을 위한 콜백 함수를 지정하고, Firebase를 초기화합니다.
+Wi-Fi 재연결을 활성화하고, 내장 LED 핀을 출력 모드로 설정합니다. 그리고 "/ledState" 경로에 초기값 0을 설정합니다.
+루프에서는 Firebase가 준비된 경우 LED 상태를 읽어와 내장 LED를 제어합니다.
+읽어온 LED 상태에 따라 내장 LED 핀을 HIGH 또는 LOW로 설정합니다.
+```
+
 ## 실행
 
 * ESP32 보드를 컴퓨터에 연결합니다.
