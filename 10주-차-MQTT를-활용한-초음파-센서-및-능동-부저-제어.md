@@ -406,7 +406,7 @@ float readUltrasonicSensor() {
 
 ### 2.
 ![11111111111](https://github.com/park-02/My_home/assets/163229907/199f396d-1044-483d-8cdd-e878beaec668)
-
+```
 reconnect() 함수는 MQTT 브로커와의 연결이 끊어졌을 때 다시 연결하는 함수입니다.
 while (!client.connected()) : MQTT가 연결되지 않는 동안에는 반복문이 실행됩니다.   
 Serial.print("MQTT 연결 시도 중..."); : 시리얼 모니터에 "MQTT 연결 시도 중이라는 메시지를 출력합니다.   
@@ -419,11 +419,11 @@ Serial.println("연결됨"); : 시리얼 모니터에 "연결됨" 메시지를 �
 Serial.print("실패, rc="); : 시리얼 모니터에 "실패, rc="메시지와 'client.stata()'의 반환값을 출력합니다.   
 Serial.println(" 5초 후 다시 시도"); 시리얼 모니터에 "5초 후 다시 시도" 메시지를 출력합니다.   
 delay(5000); : 5초 동안 대기합니다.  
-
+```
 
 ### 3.
 ![11111111111](https://github.com/park-02/My_home/assets/163229907/1af7f930-9772-4ad3-b5c3-289892d9391e)
-
+```
 long now = millis(); : 현재 시간을 밀리초 단위로 합니다.   
 if (now - lastMsgTime > 1000) { : 마지막 메시지가 전송된 이후 1초가 지났는지 확인합니다.   
 lastMsgTime = now; : 현재 시간을 lastMsgTime 변수에 저장합니다. 이렇게 함으로써 다음 메시지 전송 시간을 설정합니다.   
@@ -431,17 +431,17 @@ float sensorValue = readUltrasonicSensor(); : 초음파 센서 값을 읽어옵�
 char sensorString[8]; : 초음파 센서 값을 문자열로 변환하여 저장할 문자열 배열을 선언합니다. 최대 7자리의 숫자가 저장될 수 있도록 크기를 설정합니다.   
 dtostrf(sensorValue, 1, 2, sensorString); : sensorValue 값을 문자열로 변환하여 sensorString 배열에 저장합니다. 소수점 아래 2자리까지 표시하도록 설정합니다.   
 client.publish("user1/esp32/ultra", sensorString); : MQTT 브로커에 "user1/esp32/ultra" 토픽으로 센서 값을 발행합니다. 발행된 메시지는 문자열 형태로 변환된 sensorString 값이 됩니다.   
-
+```
 ### 4.
 ![11111111111](https://github.com/park-02/My_home/assets/163229907/705f4109-3f15-4b66-92c4-08eca4736ea1)
-
+```
 if (now - lastMsgTime > 1000) { : now가 마지막 메시지가 전송된 시간을 lastMsgTimeㄹ로 비교하여, 1초가 지났는지 확인합니다.    
 lastMsgTime = now; : 현재 시간을 lastMsgTime 변수에 저장하여 다음 메시지 전송 시간을 설정합니다.   
 float sensorValue = readUltrasonicSensor(); : 초음파 센서로부터 값을 읽어옵니다.   
 char sensorString[8]; : 초음파 센서 값을 문자열로 변환하여 저장할 문자열 배열을 선언합니다. 최대 7자리의 숫자가 저장될 수 있도록 크기를 설정합니다.    
 dtostrf(sensorValue, 1, 2, sensorString); : sensorValue 값을 문자열로 변환하여 sensorString 배열에 저장합니다. 소수점 아래 2자리까지 표시하도록 설정합니다.   
 client.publish("user1/esp32/ultra", sensorString); : MQTT 브로커에 "user1/esp32/ultra" 토픽으로 센서 값을 발행합니다. 발행된 메시지는 문자열 형태로 변환된 sensorString 값이 됩니다. 
-
+```
 
 ## 라이브러리 설치
 * “PubSubClient by Nick O’Leary”를 검색하고 설치합니다. 
@@ -534,11 +534,12 @@ void loop (){
   delay (1000 ); // 1 초 기다리기
 }
 ```
-* digitalWrite(buzzerPin, HIGH); : buzzerPin에 HIGH(전압이 가해진 상태)를 설정하여 부저를 켭니다.   
-* delay(500);: 0.5초 동안 기다립니다.   
-* digitalWrite(buzzerPin, LOW); : buzzerPin에 LOW(전압이 가해지지 않은 상태)를 설정하여 부저를 끕니다.   
-* delay(1000); : 1초 동안 기다립니다.   
-
+```
+digitalWrite(buzzerPin, HIGH); : buzzerPin에 HIGH(전압이 가해진 상태)를 설정하여 부저를 켭니다.   
+delay(500);: 0.5초 동안 기다립니다.   
+digitalWrite(buzzerPin, LOW); : buzzerPin에 LOW(전압이 가해지지 않은 상태)를 설정하여 부저를 끕니다.   
+delay(1000); : 1초 동안 기다립니다.   
+```
 
 ### 실행
   * ESP32 보드를 컴퓨터에 연결합니다.
@@ -719,13 +720,11 @@ https://github.com/park-02/My_home/assets/163229907/493e206b-dd9c-4830-b357-edd4
 
 ### 콜백 함수
 ```
-* callback() 함수: 이 함수는 MQTT 메시지를 수신할 때 자동으로 호출됩니다. 세 개의 매개변수를 받습니다.
-* topic 매개변수는 수신된 메시지의 토픽 이름을 나타냅니다. payload 매개변수는 메시지의 내용(페이로드)을 나타내며, length 매개변수는 페이로드의 길이를 나타냅니다.
-* 콜백 함수는 수신된 토픽이 구독된 토픽과 일치하는지 확인합니다.
-* 만약 일치한다면, 페이로드를 검사합니다. 페이로드가 '1'이면 부저를 켜고, '0'이면 부저를 끕니다.
+callback() 함수: 이 함수는 MQTT 메시지를 수신할 때 자동으로 호출됩니다. 세 개의 매개변수를 받습니다.
+topic 매개변수는 수신된 메시지의 토픽 이름을 나타냅니다. payload 매개변수는 메시지의 내용(페이로드)을 나타내며, length 매개변수는 페이로드의 길이를 나타냅니다.
+콜백 함수는 수신된 토픽이 구독된 토픽과 일치하는지 확인합니다.
+만약 일치한다면, 페이로드를 검사합니다. 페이로드가 '1'이면 부저를 켜고, '0'이면 부저를 끕니다.
 ```
-
-
 
 ---------------------------
 ## 후기
